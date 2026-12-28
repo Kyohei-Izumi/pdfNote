@@ -1,6 +1,6 @@
 # pdfNote Privacy Policy
 
-Last updated: November 9, 2026
+Last updated: December 26, 2026
 
 This Privacy Policy explains how personal information is handled in connection with pdfNote as published by Kyohei Izumi in the Microsoft Store (the "Store Edition") and in connection with communications that you send to us. Terms defined in the pdfNote Terms of Use have the same meanings in this Policy.
 
@@ -8,10 +8,10 @@ This Privacy Policy explains how personal information is handled in connection w
 
 This summary is provided for convenience. The full text of this Policy governs.
 
-- The Store Edition does not send your documents, their contents, their file names or information about how you use it to us or to any third party. Information leaves the Store Edition only in the cases described in Section 6, such as when you print or open a link.
-- The Store Edition itself connects to the internet only to download OCR language data, and only if you agree (Section 6(g)). It checks for a newer version only after asking you each time, and the check is made by the Microsoft Store component of Windows (Section 6(i)). The Microsoft Store review window opens only when you choose Write a Review (Section 6(j)). If the Store Edition closes unexpectedly because of an error, Windows may send an error report to Microsoft, as your Windows settings allow (Section 6(h)).
+- The Store Edition does not send your documents, their contents, their file names or information about how you use it to us. The text of your documents goes to a third party only when you choose ChatGPT in the AI chat, agree to it and send a question (Section 6(l)). Otherwise, information leaves the Store Edition only in the cases described in Section 6, such as when you print or open a link.
+- The Store Edition itself connects to the internet only to download OCR language data, and only if you agree (Section 6(g)), for digital signatures, only if you agree (Section 6(k)), and to sign in to ChatGPT and send questions to it, only if you agree (Section 6(l)). It checks for a newer version only after asking you each time, and the check is made by the Microsoft Store component of Windows (Section 6(i)). The Microsoft Store review window opens only when you choose Write a Review (Section 6(j)). If the Store Edition closes unexpectedly because of an error, Windows may send an error report to Microsoft, as your Windows settings allow (Section 6(h)).
 - The Store Edition contains no advertising, analytics or telemetry, and it does not use an advertising identifier or location information.
-- Your documents, the paths of the files you open, recovery copies and the error log are stored only on your device. We have no access to them (Section 4).
+- Your documents, the paths of the files you open, recovery copies, the error log, a record of the status of your Premium Purchases and the access information for ChatGPT are stored only on your device. We have no access to them (Section 4).
 - We receive personal information only when you contact us (Section 8). Apart from that, we see only aggregated or de-identified reports that Microsoft makes available to app publishers (Section 7).
 
 ## 1. Who We Are
@@ -30,7 +30,9 @@ Kyohei Izumi, an individual residing in Japan who develops and publishes the Sto
 
 (c) Unofficial Copies, as defined in the Terms of Use. We do not provide Unofficial Copies and cannot know how an Unofficial Copy, which may have been modified, handles information.
 
-2.3 The Store Edition processes the documents that you open only on your device and only as needed for the functions that you use. We do not receive your documents and do not process personal information contained in them on your behalf. If your documents contain personal information about other people, you are responsible for handling it in accordance with the laws that apply to you.
+(d) ChatGPT and other services provided by OpenAI, which are governed by OpenAI's terms of use and privacy policy (Section 6(l)).
+
+2.3 Except as described in Section 6(l), the Store Edition processes the documents that you open only on your device and only as needed for the functions that you use. We do not receive your documents and do not process personal information contained in them on your behalf. If your documents contain personal information about other people, you are responsible for handling it in accordance with the laws that apply to you.
 
 ## 3. What the Store Edition Does Not Do
 
@@ -46,13 +48,13 @@ Because the Store Edition does not collect personal information over the interne
 
 ## 4. Information Stored on Your Device
 
-The documents that the Store Edition works with, the paths of the files you open, recovery copies and the error log are stored only on your device and are not sent anywhere, except as described in Section 6.
+The documents that the Store Edition works with, the paths of the files you open, recovery copies, the error log, a record of the status of your Premium Purchases (only the identifiers of the add-ons and the dates on which they expire) and the access information for ChatGPT (Section 6(l)) are stored only on your device and are not sent anywhere, except as described in Section 6.
 
 ## 5. Information Written into Your Documents
 
 5.1 When you add or edit a sticky note, the Store Edition records your Windows user name as its author. Anyone who receives the saved document can usually see this name in PDF software. Sanitizing does not remove it. Check your documents before you share them.
 
-5.2 Text, annotations, form entries and document properties that you add become part of the document, and anyone who receives the document may be able to read them.
+5.2 Text, annotations, form entries, digital signatures and document properties that you add become part of the document, and anyone who receives the document may be able to read them.
 
 5.3 The limits of redaction and sanitizing are described in Section 8.4 of the Terms of Use.
 
@@ -70,7 +72,7 @@ Information leaves the Store Edition only in the following cases. Apart from the
 
 (e) **Opening files while the Store Edition is running.** When you open a PDF file while the Store Edition is already running, the file path is passed to the running instance through a named pipe on your device. The name of the pipe includes your Windows user name. No network connection is made.
 
-(f) **Windows and other services.** File dialogs, File Explorer, updates delivered by the Microsoft Store and diagnostic data collected by Windows are functions of Windows and are governed by Microsoft's terms and privacy statement. If you open or save documents in a folder that OneDrive or another cloud storage service synchronizes, that service transmits them under its own terms.
+(f) **Windows and other services.** File dialogs, File Explorer, updates delivered by the Microsoft Store and diagnostic data collected by Windows are functions of Windows and are governed by Microsoft's terms and privacy statement. If you open or save documents in a folder that OneDrive or another cloud storage service synchronizes, that service transmits them under its own terms. Software that you use to enter text, such as an input method, may, depending on its settings, send the text you enter to the company that provides it.
 
 (g) **Downloading OCR language data.** If the language data that OCR needs is not on your device, the Store Edition asks you whether to download it. Only if you agree does it connect to GitHub (raw.githubusercontent.com), operated by GitHub, Inc., and download language data files published by the Tesseract OCR project. GitHub receives the information that any internet request carries, such as your IP address, together with the names of the files requested and the name and version of the Store Edition. Your documents, their contents, their file names and information about how you use the Store Edition are not sent. GitHub handles this information under its privacy statement. The downloaded files are stored on your device.
 
@@ -79,6 +81,10 @@ Information leaves the Store Edition only in the following cases. Apart from the
 (i) **Checking for a newer version.** When you choose Check for Updates in the Update History window, which opens from the version number, the Store Edition first asks whether it may connect to the internet. Only if you agree does it ask the Microsoft Store component of Windows whether an update of the Store Edition is available; that component communicates with Microsoft. The Store Edition receives only information about whether an update is available. It sends nothing itself and downloads no update; updates are delivered through the Microsoft Store (Section 6(f)).
 
 (j) **Ratings and reviews.** Some time after it starts, the Store Edition may show a window asking you to review it in the Microsoft Store. Only if you choose Write a Review does the Store Edition ask the Microsoft Store component of Windows to open its rating and review window; that component communicates with Microsoft. The ratings and reviews you enter there are handled by Microsoft and published as described in Section 7.3. The Store Edition receives only the result, such as whether the rating and review window was shown. If you choose Not Now, the Store Edition does not connect to the internet.
+
+(k) **Digital signatures.** When you add a timestamp or long-term validation information to a digital signature, check signatures online, or download the EU trusted lists, the Store Edition asks you each time whether to connect to the internet. Only if you agree does it connect to the timestamp server you registered, to the certificate authorities named in the certificates, or to the publishers of the trusted lists. They receive the information that any internet request carries, such as your IP address, together with the name and version of the Store Edition and the information the task needs, such as a value calculated from the signature or a certificate's serial number. Your documents, their contents and their file names are not sent. When you check signatures online, Windows may also connect to Microsoft's servers or to locations named in the certificates to obtain certificates of certificate authorities that are missing.
+
+(l) **ChatGPT.** You may use your own ChatGPT account and plan in the AI chat of the Store Edition. Only when you choose Continue with ChatGPT and agree to the confirmation does the Store Edition open OpenAI's sign-in page in your default browser and connect to the servers at auth.openai.com and api.openai.com of OpenAI OpCo, LLC or OpenAI Ireland Ltd, depending on where you live ("OpenAI"). You sign in on OpenAI's page; the Store Edition never receives your password. When you sign in, the Store Edition sends OpenAI its name and a random identifier that it creates to tell your device apart. The Store Edition keeps the access information (tokens) that OpenAI issues and the email address of the account you signed in with only on your device, encrypted with a Windows feature. The first time you use ChatGPT, the Store Edition shows what will be sent and to whom and asks for your consent. Only if you agree does it, from then on, each time you send a question, send your question, the text of the document you chose to include with it and the earlier messages of that conversation to OpenAI. The Store Edition asks OpenAI not to store the conversation. OpenAI handles this information, and the information that any internet request carries, such as your IP address, under the terms of use between you and OpenAI and OpenAI's privacy policy, and may handle it in the United States and other countries. The files themselves and their file names are not sent. When you sign out, the Store Edition asks OpenAI to revoke the tokens and deletes the tokens stored on your device. We charge nothing for the use of ChatGPT and do not receive the information sent to OpenAI.
 
 The Store Edition does not otherwise connect to the internet. Text recognition (OCR) is performed on your device.
 

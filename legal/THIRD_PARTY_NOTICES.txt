@@ -219,6 +219,132 @@ typing_extensions 4.15.0 (used by PyWinRT, python-docx and python-pptx)
     License:   Python Software Foundation License Version 2 (Python-LICENSE.txt)
     Copyright: Python Software Foundation
 
+The libraries of digital signatures (pdfNote 8.3): signing PDFs, time
+stamps, long-term validation data, checking signatures, and reading the
+EU trusted lists.
+
+pyHanko 0.38.1
+    License:   MIT (THIRD_PARTY_LICENSES.txt, section 17); its PDF reading
+               code is derived from PyPDF2, under BSD-3-Clause (section 17)
+    Copyright: Copyright (c) 2020-2023 Matthias Valvekens
+               PyPDF2: Copyright (c) 2006-2008, Mathieu Fenniak; some
+               contributions copyright (c) 2007, Ashish Kulkarni; some
+               contributions copyright (c) 2014, Steve Witham
+
+pyhanko-certvalidator 0.33.0
+    License:   MIT (THIRD_PARTY_LICENSES.txt, section 17)
+    Copyright: Copyright (c) 2015-2018 Will Bond
+               Copyright (c) 2020-2023 Matthias Valvekens
+
+cryptography 50.0.2
+    License:   Apache-2.0 OR BSD-3-Clause, at the user's choice
+               (Apache-2.0.txt; THIRD_PARTY_LICENSES.txt, section 17)
+    Copyright: Copyright (c) Individual contributors
+
+    Built into its compiled module (cryptography/hazmat/bindings/_rust.pyd)
+    by the cryptography project's Windows build:
+      OpenSSL 4.0.3             Apache-2.0          The OpenSSL Project Authors
+      Rust crates linked into the module (those cryptography 50.0.2's
+      Cargo.lock names that are not used only while building), each under
+      the license crates.io gives for that version, copyright its authors:
+        asn1 0.24.1             BSD-3-Clause
+        base64 0.23.0           MIT OR Apache-2.0
+        bitflags 2.13.1         MIT OR Apache-2.0
+        cfg-if 1.0.4            MIT OR Apache-2.0
+        foreign-types 0.3.2     MIT OR Apache-2.0
+        foreign-types-shared 0.1.1
+                                MIT OR Apache-2.0
+        itoa 1.0.18             MIT OR Apache-2.0
+        libc 0.2.189            MIT OR Apache-2.0
+        once_cell 1.21.4        MIT OR Apache-2.0
+        openssl 0.10.81         Apache-2.0
+        openssl-sys 0.9.117     MIT
+        pem 4.0.0               MIT
+        portable-atomic 1.14.0  Apache-2.0 OR MIT
+        pyo3 0.29.2             MIT OR Apache-2.0
+        pyo3-ffi 0.29.2         MIT OR Apache-2.0
+        self_cell 1.3.0         Apache-2.0 OR GPL-2.0-only (used under Apache-2.0)
+      Where a crate offers MIT or Apache-2.0, pdfNote uses it under either;
+      the texts are in Apache-2.0.txt and THIRD_PARTY_LICENSES.txt,
+      section 17.
+
+cffi 2.1.1 (its compiled module, which cryptography loads)
+    License:   MIT-0 (THIRD_PARTY_LICENSES.txt, section 20)
+    Copyright: Armin Rigo, Maciej Fijalkowski (the authors cffi names)
+
+    Built into its compiled module (_cffi_backend.*.pyd) by the cffi
+    project's Windows build:
+      libffi (cffi's copy for Windows, src/c/libffi_x86_x64)
+                                MIT                 Red Hat, Inc.; Ranjit Mathew; Bo
+                                                    Thorsen; Roger Sayle; and others
+
+pycparser 3.12 (used by cffi)
+    License:   BSD-3-Clause (THIRD_PARTY_LICENSES.txt, section 17)
+    Copyright: Copyright (c) 2008-2027, Eli Bendersky
+
+tzlocal 5.4.5
+    License:   MIT (THIRD_PARTY_LICENSES.txt, section 17)
+    Copyright: Copyright 2011-2017 Lennart Regebro
+
+tzdata 2026.6
+    License:   Apache-2.0 (Apache-2.0.txt); the IANA time zone data in it is
+               in the public domain
+    Copyright: Copyright (c) 2020, Paul Ganssle (Google);
+               Copyright (c) 2026, Stan Ulbrych
+
+uritools 7.0.1
+    License:   MIT (THIRD_PARTY_LICENSES.txt, section 17)
+    Copyright: Copyright (c) 2014-2026 Thomas Kemmer
+
+oscrypto 1.3.0
+    License:   MIT (THIRD_PARTY_LICENSES.txt, section 17)
+    Copyright: Copyright (c) 2015-2022 Will Bond
+
+aiohttp 3.14.5 (pyHanko imports it; pdfNote's own connections do not use it)
+    License:   Apache-2.0 (Apache-2.0.txt); its HTTP parser llhttp under MIT
+               (THIRD_PARTY_LICENSES.txt, section 17)
+    Copyright: Copyright aio-libs contributors
+               llhttp: Copyright (c) 2018 Fedor Indutny
+
+aiohappyeyeballs 2.7.1
+    License:   Python Software Foundation License Version 2 (Python-LICENSE.txt)
+    Copyright: J. Nick Koston (the author it names); code from CPython,
+               Copyright (c) Python Software Foundation
+
+aiosignal 1.4.0, frozenlist 1.8.0
+    License:   Apache-2.0 (Apache-2.0.txt)
+    Copyright: Copyright 2013-2019 Nikolay Kim and Andrew Svetlov
+
+multidict 7.2.1
+    License:   Apache-2.0 (Apache-2.0.txt)
+    Copyright: Copyright aio-libs contributors
+
+propcache 0.5.4, yarl 1.25.1
+    License:   Apache-2.0 (Apache-2.0.txt)
+    Copyright: Copyright 2016-2021, Andrew Svetlov and aio-libs team
+
+attrs 26.1.0
+    License:   MIT (THIRD_PARTY_LICENSES.txt, section 17)
+    Copyright: Copyright (c) 2015 Hynek Schlawack and the attrs contributors
+
+idna 3.20
+    License:   BSD-3-Clause (THIRD_PARTY_LICENSES.txt, section 17)
+    Copyright: Copyright (c) 2013-2026, Kim Davies and contributors
+
+certifi 2026.11.20 (used by signxml)
+    License:   MPL-2.0 (THIRD_PARTY_LICENSES.txt, section 19); its source is
+               published at the address in section 4
+    Copyright: Kenneth Reitz (the author it names); the certificate bundle
+               is a modified version of Mozilla's ca-bundle.crt
+
+signxml 5.4.0
+    License:   Apache-2.0 (Apache-2.0.txt)
+    Copyright: Andrey Kislyuk and the SignXML contributors
+
+xsdata 26.11.1
+    License:   MIT (THIRD_PARTY_LICENSES.txt, section 17)
+    Copyright: Copyright (c) 2021-2024 Christodoulos Tsoulloftas
+
 The libraries of File > Export, which writes Word, PowerPoint and Excel files
 (pdfNote 6.7). EXPORT_LIBRARY_LICENSES.txt reproduces their license files as
 each is distributed, with those of the libraries built into them.
@@ -314,7 +440,7 @@ the full text of every license above that does not have a file of its own:
 OFL-1.1, FTL, IJG, the libjpeg-turbo BSD license, libpng, Unicode-3.0,
 HarfBuzz, PCRE2, X11 and HPND, HPND-sell-variant, MIT-open-group, Imlib2,
 the ICC profile license, LCS/Telegraphics, the SHA-1 notice, libwebp, MIT,
-BSD-3-Clause, BSD-2-Clause, ISC, zlib, libtiff and CC0-1.0.
+BSD-3-Clause, BSD-2-Clause, ISC, zlib, libtiff, CC0-1.0, MPL-2.0 and MIT-0.
 
 EXPORT_LIBRARY_LICENSES.txt reproduces the license files of the libraries of
 File > Export, as each is distributed, and LGPL-2.1.txt is the GNU Lesser
@@ -407,6 +533,69 @@ of the components, for the exact versions in this build, is published here:
   fontTools 4.66.1
     https://files.pythonhosted.org/packages/87/b6/126c659ab7e0e03e01a5f5d223abf7b2c0691ae92718085a212a3924a2a3/fonttools-4.66.1.tar.gz
     SHA-256 64967c6ddb0d4c610dfd8cb1485981b2d27972ddfb7d4bbbd9e199d2a089c450
+  pyHanko 0.38.1
+    https://files.pythonhosted.org/packages/89/d6/dd2189158321cd5a4326a4d82121cce8d0a1a8037deb5cdabab2e8f32d4a/pyhanko-0.38.1.tar.gz
+    SHA-256 27348b2bb5c6756402102a930b3404a1ccce4d1102f81e56399df268dd90f70d
+  pyhanko-certvalidator 0.33.0
+    https://files.pythonhosted.org/packages/7f/49/f6ec683b23c1275940c2f68490b2bfbfe6ed246b50b7108561ef21678372/pyhanko_certvalidator-0.33.0.tar.gz
+    SHA-256 a4c3309f99c77cdcad24532f75340bd8cc8b108aa8992b8102d44f250ebd449c
+  cryptography 50.0.2
+    https://files.pythonhosted.org/packages/9d/af/182eb91b0df3fe75c4d9f26fe70684569566745f6ba7e5c9c73a862c5252/cryptography-50.0.2.tar.gz
+    SHA-256 7b46165bb56eb4704e2eaaf86f3c940d19154535d9b0ca7d6d590b04060e00d5
+  cffi 2.1.1
+    https://files.pythonhosted.org/packages/9e/ef/008a1939e372c06329a3fce4279c02f328488f3526744906eeec3da7ad5f/cffi-2.1.1.tar.gz
+    SHA-256 dd31f52ea1086513bb9df30f8fcee9b8918323ae067a3d5b78bc826a000712be
+  pycparser 3.12
+    https://files.pythonhosted.org/packages/cb/27/eeb9f307bf07060f3d9f9aa0fb8c15b01bdfded0a941e4b2719c7f94cacd/pycparser-3.12.tar.gz
+    SHA-256 f03387877eab82ce01bbdfd0ba7252ee55a90b1c708d5129e2ce915475cf1db6
+  tzlocal 5.4.5
+    https://files.pythonhosted.org/packages/d8/89/2bd035df331499589fc92e59375c17c6cea6a500453b2c5f6a6ec9572825/tzlocal-5.4.5.tar.gz
+    SHA-256 ba976898bad27945178c9ca25c222c19e322b30c10342b9f40b46714f70d2d5f
+  tzdata 2026.6
+    https://files.pythonhosted.org/packages/7a/29/6a1391d31cd00ff9e927215a224a880e1e84e826b64ba80a499e51c074d8/tzdata-2026.6.tar.gz
+    SHA-256 85d2cd9c09f81f0bb29db27759fc83af4f1e620efb814f8c5bf8b4cc4feece6d
+  uritools 7.0.1
+    https://files.pythonhosted.org/packages/60/02/88acd6b71ad0984fb8e1886f988f3a8ecd1eedfff2b27a11d1ce2302ef48/uritools-7.0.1.tar.gz
+    SHA-256 abf09f899b925fad05407d7f39061318c6be62cce065db727a024daadf96eebf
+  oscrypto 1.3.0
+    https://files.pythonhosted.org/packages/06/81/a7654e654a4b30eda06ef9ad8c1b45d1534bfd10b5c045d0c0f6b16fecd2/oscrypto-1.3.0.tar.gz
+    SHA-256 6f5fef59cb5b3708321db7cca56aed8ad7e662853351e7991fcf60ec606d47a4
+  aiohttp 3.14.5
+    https://files.pythonhosted.org/packages/6c/4c/bdccd81e9ee225b69c60e7766c9a5b05364f118f4d383713b89a682d772d/aiohttp-3.14.5.tar.gz
+    SHA-256 5558a7f5a05af9ecf744af91e5baefc436f93c9333e656c27ec253f9a6bbe178
+  aiohappyeyeballs 2.7.1
+    https://files.pythonhosted.org/packages/ce/f4/eec0465c2f67b2664688d0240b3212d5196fd89e741df67ddb81f8d35658/aiohappyeyeballs-2.7.1.tar.gz
+    SHA-256 065665c041c42a5938ed220bdcd7230f22527fbec085e1853d2402c8a3615d9d
+  aiosignal 1.4.0
+    https://files.pythonhosted.org/packages/61/62/06741b579156360248d1ec624842ad0edf697050bbaf7c3e46394e106ad1/aiosignal-1.4.0.tar.gz
+    SHA-256 f47eecd9468083c2029cc99945502cb7708b082c232f9aca65da147157b251c7
+  attrs 26.1.0
+    https://files.pythonhosted.org/packages/9a/8e/82a0fe20a541c03148528be8cac2408564a6c9a0cc7e9171802bc1d26985/attrs-26.1.0.tar.gz
+    SHA-256 d03ceb89cb322a8fd706d4fb91940737b6642aa36998fe130a9bc96c985eff32
+  frozenlist 1.8.0
+    https://files.pythonhosted.org/packages/2d/f5/c831fac6cc817d26fd54c7eaccd04ef7e0288806943f7cc5bbf69f3ac1f0/frozenlist-1.8.0.tar.gz
+    SHA-256 3ede829ed8d842f6cd48fc7081d7a41001a56f1f38603f9d49bf3020d59a31ad
+  multidict 7.2.1
+    https://files.pythonhosted.org/packages/7b/6b/29ef8e752f5854dcc267ded0652c475bec99b86f255957a0d4fcad657b18/multidict-7.2.1.tar.gz
+    SHA-256 e8af3e6f1bdbc31fd762b094133b478b89988eaebc63cbe82b1d9e3bbd15cede
+  propcache 0.5.4
+    https://files.pythonhosted.org/packages/b3/9a/9fbf4e4ec0c2d7f1c32519fff782ef467859b8faa9fbc5331a96f6395d43/propcache-0.5.4.tar.gz
+    SHA-256 ff6b113f50bc066a698db5d944d2c6dc7507168dd3341e255a8892fd0715a558
+  yarl 1.25.1
+    https://files.pythonhosted.org/packages/75/16/e8be8e2fb175bbf41a0680381a319f1199fae256588241a2ac8677eafb49/yarl-1.25.1.tar.gz
+    SHA-256 03dd38de09bc213e9a8b29761eec33ee1d5318dac0e49d8af36e4d27830e23a7
+  idna 3.20
+    https://files.pythonhosted.org/packages/f5/08/8eea9d4b8302028f3abb2c0813953f7aec26d33b7a8960ed760e65ff29fa/idna-3.20.tar.gz
+    SHA-256 a7db850025b95ded1eae8a46181a1a6c56c92c96f0e2b005d9ff8dc0210cab44
+  certifi 2026.11.20
+    https://files.pythonhosted.org/packages/51/33/4cd27639502f010084bcef7a2036391dd637439901341ce1a530f36f6e51/certifi-2026.11.20.tar.gz
+    SHA-256 af1cb240a8133f105aa52684a3a3258339d7f2fd0bd4e2812698ff5cf5588c4e
+  signxml 5.4.0
+    https://files.pythonhosted.org/packages/ef/d7/a475e7a66653875218664885c8ee6c3d0896a9e6ddba8702d392be460667/signxml-5.4.0.tar.gz
+    SHA-256 ea2cd064d6f8b512e7d9420b61f585eae1f411bb5fba4e909c4d67806c3aa704
+  xsdata 26.11.1
+    https://files.pythonhosted.org/packages/e8/01/0e78785bc5581100ef6ce0e7d70a2ebe3943320f981e19037f863753498c/xsdata-26.11.1.tar.gz
+    SHA-256 e32e3fc32ff70243c99efe04dd61965d7f55e54e475ed9b55ba80c033438ac92
 
 Copies of these archives are also published with each pdfNote release, at
 the location of pdfNote's source code.

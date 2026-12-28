@@ -2,178 +2,335 @@
  "_comment": "The release notes of each version, as the Store's \"What's new in this version\" said them, in every display language of pdfNote (6.52). The current version's notes must match store/listing/listing_<language>.md word for word (functional_qa). Old Norse is in runes, made by tools/runes.py from docs/l10n/non_normalized.json.",
  "versions": [
   {
-   "version": "1.1.1",
+   "version": "1.2.0",
    "notes": {
     "ja": [
-     "PDF を全画面で 1 ページずつ映す「発表」を追加しました。レーザー ポインター、ペン、蛍光ペンで書き込みながら発表でき、PowerPoint に資料を作り直す必要はありません。",
-     "付箋に返信したり、選んだ文字に付箋を付けたりできるようになりました。",
-     "複数の画像や図形を、左揃え・中央揃えなどできれいに配置できるようになりました。",
-     "画像とテキスト ボックスも回転できるようになりました。",
-     "目次（しおり）の項目のレベルを上げ下げして、章と節を整理できるようになりました。",
-     "ダイナミックツールバーを改良し、そのとき使えるボタンだけが出るようにしました。",
-     "そのほかの不具合の修正と改善。"
+     "電子署名と、受け取った PDF の署名の確認に対応",
+     "「原本編集モード」を追加",
+     "検索のバーからの置換に対応",
+     "「AI チャット」を追加",
+     "ページ番号の入力でのページ移動と、移動前の場所への復帰に対応",
+     "そのほかの不具合の修正と改善"
     ],
     "en": [
-     "Present a PDF full screen, one page at a time, and draw on the page with the laser pointer, pen and highlighter as you speak. No more remaking your slides in PowerPoint.",
-     "Reply to sticky notes, and add a sticky note to selected text.",
-     "Line up several images and shapes neatly with Align Left, Align Center and more.",
-     "Rotate images and text boxes, too.",
-     "Promote and demote table of contents entries to organize chapters and sections.",
-     "Improved the dynamic toolbar so that it shows only the buttons you can use at that moment.",
+     "Added digital signatures and checking the signatures on PDFs you receive.",
+     "Added support for editing existing text in PDFs.",
+     "Added support for replacing text from the search bar.",
+     "Added AI Chat.",
+     "Added support for going to a page by typing its number and returning to where you were.",
      "Other fixes and improvements."
     ],
     "zh_CN": [
-     "新增“演示”：可全屏逐页放映 PDF，演示时可用激光笔、笔和荧光笔在页面上书写，无需再把资料重新做成 PowerPoint。",
-     "可回复便笺，也可为选中的文本添加便笺。",
-     "可用左对齐、水平居中等方式整齐排列多个图片和图形。",
-     "图片和文本框现在也可旋转。",
-     "可在目录中提升或降低条目的级别，整理章节结构。",
-     "改进了动态工具栏，只显示当前可用的按钮。",
-     "其他问题修复和改进。"
+     "支持数字签名，并可验证收到的 PDF 上的签名",
+     "支持编辑 PDF 中的现有文本",
+     "支持在搜索栏中替换",
+     "新增“AI 聊天”",
+     "支持输入页码转到页面，并可返回转到前的位置",
+     "其他问题修复和改进"
     ],
     "ko": [
-     "PDF를 전체 화면으로 한 페이지씩 보여 주는 프레젠테이션 기능이 추가되었습니다. 레이저 포인터, 펜, 형광펜으로 페이지에 쓰면서 발표할 수 있어 PowerPoint로 자료를 다시 만들 필요가 없습니다.",
-     "스티커 메모에 회신하고, 선택한 텍스트에 스티커 메모를 붙일 수 있습니다.",
-     "여러 이미지와 도형을 왼쪽 맞춤, 가운데 맞춤 등으로 깔끔하게 정렬할 수 있습니다.",
-     "이미지와 텍스트 상자도 회전할 수 있습니다.",
-     "목차 항목의 수준을 올리거나 내려 장과 절을 정리할 수 있습니다.",
-     "동적 도구 모음을 개선해 그때 사용할 수 있는 단추만 표시되도록 했습니다.",
-     "그 밖의 문제 수정 및 개선."
+     "디지털 서명 및 받은 PDF의 서명 확인 지원",
+     "PDF의 기존 텍스트 편집 지원",
+     "검색 창에서 바꾸기 지원",
+     "'AI 채팅' 추가",
+     "페이지 번호 입력으로 페이지 이동 및 이동 전 위치로 돌아가기 지원",
+     "그 밖의 문제 수정 및 개선"
     ],
     "es": [
-     "Presenta el PDF a pantalla completa, página a página, y dibuja en la página con el puntero láser, el lápiz y el marcador de resaltado mientras hablas. Se acabó rehacer tus diapositivas en PowerPoint.",
-     "Responde a las notas adhesivas y añade una nota adhesiva al texto seleccionado.",
-     "Alinea con orden varias imágenes y formas, por ejemplo a la izquierda o al centro.",
-     "Gira también imágenes y cuadros de texto.",
-     "Aumenta o disminuye el nivel de las entradas de la tabla de contenido para organizar capítulos y secciones.",
-     "Barra de herramientas dinámica mejorada: ahora solo muestra los botones que puedes usar en cada momento.",
+     "Firma digital de PDF y comprobación de las firmas de los PDF recibidos.",
+     "Edición del texto existente en los PDF.",
+     "Reemplazo de texto desde la barra de búsqueda.",
+     "Nuevo chat de IA.",
+     "Salto a una página por su número y regreso al lugar anterior.",
      "Otras correcciones y mejoras."
     ],
     "fr": [
-     "Présentation du PDF en plein écran, page par page, en dessinant sur la page avec le pointeur laser, le stylet ou le surligneur. Fini de refaire vos diapositives dans PowerPoint.",
-     "Réponse aux pense-bêtes et ajout d'un pense-bête au texte sélectionné.",
-     "Alignement de plusieurs images et formes, par exemple à gauche ou au centre.",
-     "Rotation possible aussi pour les images et les zones de texte.",
-     "Hausse et abaissement du niveau des entrées du sommaire, pour organiser chapitres et sections.",
-     "Barre d'outils dynamique améliorée : seuls les boutons utilisables à ce moment-là s'affichent.",
+     "Signature numérique des PDF et vérification des signatures reçues.",
+     "Modification directe du texte existant dans les PDF.",
+     "Remplacement de texte depuis la barre de recherche.",
+     "Nouveau chat IA.",
+     "Accès à une page par son numéro, et retour à l'endroit précédent.",
      "Autres corrections et améliorations."
     ],
     "ru": [
-     "Презентация: PDF во весь экран, страница за страницей, а во время показа можно рисовать на странице лазерной указкой, пером и маркером. Больше не нужно переделывать материалы в PowerPoint.",
-     "Ответы на записки и добавление записки к выделенному тексту.",
-     "Выравнивание нескольких изображений и фигур, например по левому краю или по центру.",
-     "Поворот теперь доступен и для изображений, и для текстовых полей.",
-     "Повышение и понижение уровня пунктов оглавления, чтобы упорядочить главы и разделы.",
-     "Улучшена динамическая панель инструментов: теперь на ней видны только кнопки, которые можно использовать в данный момент.",
+     "Цифровая подпись PDF и проверка подписей в полученных PDF.",
+     "Редактирование существующего текста в PDF.",
+     "Замена текста из строки поиска.",
+     "Новый чат с ИИ.",
+     "Переход на страницу по ее номеру и возврат туда, где вы были до перехода.",
      "Прочие исправления и улучшения."
     ],
     "ar": [
-     "اعرض ملف PDF بملء الشاشة صفحةً بعد صفحة، وارسم على الصفحة أثناء العرض باستخدام مؤشر الليزر والقلم وقلم التمييز. لا حاجة بعد الآن إلى إعادة إعداد موادك في PowerPoint.",
-     "ردّ على الملاحظات الملصقة، وأضف ملاحظة ملصقة إلى النص المحدد.",
-     "استخدم محاذاة لليسار ومحاذاة المركز وغيرهما لترتيب عدة صور وأشكال بدقة.",
-     "دوّر الصور ومربعات النص أيضاً.",
-     "استخدم الترقية والتخفيض في جدول المحتويات لتنظيم الفصول والأقسام.",
-     "تحسين شريط الأدوات الديناميكي ليعرض فقط الأزرار التي يمكنك استخدامها في تلك اللحظة.",
+     "دعم التوقيع الرقمي، والتحقق من التواقيع في ملفات PDF التي تصلك.",
+     "دعم تحرير النص الموجود في ملفات PDF.",
+     "دعم الاستبدال من شريط البحث.",
+     "إضافة «دردشة الذكاء الاصطناعي».",
+     "دعم الانتقال إلى صفحة بكتابة رقمها، والعودة إلى المكان السابق.",
      "إصلاحات وتحسينات أخرى."
     ],
     "de": [
-     "PDFs im Vollbild präsentieren, Seite für Seite, und dabei mit Laserpointer, Stift und Textmarker auf die Seite zeichnen. Folien müssen nicht mehr in PowerPoint neu erstellt werden.",
-     "Auf Kurznotizen antworten und markierten Text mit einer Kurznotiz versehen.",
-     "Mehrere Bilder und Formen sauber ausrichten, etwa linksbündig oder horizontal zentriert.",
-     "Auch Bilder und Textfelder drehen.",
-     "Einträge im Inhaltsverzeichnis höher- oder tieferstufen und so Kapitel und Abschnitte gliedern.",
-     "Verbesserte dynamische Symbolleiste: Sie zeigt nur die Schaltflächen, die gerade verwendet werden können.",
+     "Digitale Signatur für PDFs und Prüfung erhaltener Signaturen.",
+     "Bearbeiten von vorhandenem Text in PDFs.",
+     "Ersetzen direkt aus der Suchleiste.",
+     "Neuer KI-Chat.",
+     "Seitenwechsel per Seitenzahl und Rückkehr zur vorherigen Stelle.",
      "Weitere Fehlerbehebungen und Verbesserungen."
     ],
     "pt_BR": [
-     "Apresente o PDF em tela inteira, página por página, e desenhe na página com o apontador laser, a caneta e o marca-texto enquanto fala. Chega de refazer seus slides no PowerPoint.",
-     "Responda a notas autoadesivas e adicione uma nota autoadesiva ao texto selecionado.",
-     "Alinhe várias imagens e formas com precisão, por exemplo à esquerda ou ao centro.",
-     "Gire também imagens e caixas de texto.",
-     "Promova ou rebaixe as entradas do sumário para organizar capítulos e seções.",
-     "Barra de ferramentas dinâmica aprimorada: agora ela mostra apenas os botões que você pode usar no momento.",
+     "Assinatura digital de PDFs e verificação das assinaturas recebidas.",
+     "Edição do texto existente nos PDFs.",
+     "Substituição de texto pela barra de pesquisa.",
+     "Novo Chat de IA.",
+     "Navegação para uma página pelo número e retorno ao local anterior.",
      "Outras correções e melhorias."
     ],
     "pt_PT": [
-     "Apresente o PDF em ecrã inteiro, página a página, e desenhe na página com o ponteiro laser, a caneta e o marcador enquanto fala. Acabou-se refazer os diapositivos no PowerPoint.",
-     "Responda a notas autocolantes e adicione uma nota autocolante ao texto selecionado.",
-     "Alinhe várias imagens e formas com precisão, por exemplo à esquerda ou ao centro.",
-     "Rode também imagens e caixas de texto.",
-     "Aumente ou diminua o nível das entradas do índice para organizar capítulos e secções.",
-     "Barra de ferramentas dinâmica melhorada: agora mostra apenas os botões que pode utilizar nesse momento.",
+     "Assinatura digital de PDFs e verificação das assinaturas recebidas.",
+     "Edição do texto existente nos PDFs.",
+     "Substituição de texto a partir da barra de pesquisa.",
+     "Novo Chat de IA.",
+     "Acesso a uma página pelo número e regresso ao local anterior.",
      "Outras correções e melhorias."
     ],
     "hi": [
-     "PDF को पूर्ण स्क्रीन में एक-एक पृष्ठ करके प्रस्तुत करें और प्रस्तुति के दौरान लेसर सूचक, पेन और हाइलाइटर से पृष्ठ पर लिखें. अब PowerPoint में स्लाइड दोबारा बनाने की ज़रूरत नहीं.",
-     "स्टिकी नोट का उत्तर दें और चयनित टेक्स्ट पर स्टिकी नोट जोड़ें.",
-     "कई छवियों और आकृतियों को बाएँ या केंद्र में संरेखित करके व्यवस्थित करें.",
-     "छवियों और टेक्स्ट बॉक्स को भी घुमाएँ.",
-     "सामग्री तालिका की प्रविष्टियों का स्तर बढ़ाएँ या घटाएँ और अध्यायों व खंडों को व्यवस्थित करें.",
-     "डायनैमिक टूलबार बेहतर किया गया: अब यह केवल वही बटन दिखाता है जिनका उस समय उपयोग किया जा सकता है.",
+     "PDF पर डिजिटल हस्ताक्षर और मिले हुए PDF के हस्ताक्षरों की जाँच का समर्थन.",
+     "PDF के मौजूदा टेक्स्ट को संपादित करने की सुविधा जोड़ी गई.",
+     "खोज बार से टेक्स्ट बदलने का समर्थन.",
+     "AI चैट सुविधा जोड़ी गई.",
+     "पृष्ठ संख्या लिखकर पृष्ठ पर जाने और पिछली जगह पर लौटने का समर्थन.",
      "अन्य समस्याओं का समाधान और सुधार."
     ],
     "bn": [
-     "PDF পূর্ণ স্ক্রিনে এক পৃষ্ঠা করে উপস্থাপন করুন, আর উপস্থাপনার সময় লেজার নির্দেশক, পেন ও হাইলাইটার দিয়ে পৃষ্ঠায় লিখুন। PowerPoint-এ স্লাইড নতুন করে বানানোর দিন শেষ।",
-     "স্টিকি নোটে উত্তর দিন, আর নির্বাচিত টেক্সটে স্টিকি নোট যোগ করুন।",
-     "একাধিক ছবি ও আকৃতিকে বামে বা কেন্দ্রে সারিবদ্ধ করে গুছিয়ে রাখুন।",
-     "ছবি ও টেক্সট বক্সও ঘোরান।",
-     "সূচিপত্রের এন্ট্রির স্তর বাড়িয়ে বা কমিয়ে অধ্যায় ও অংশ গুছিয়ে নিন।",
-     "ডায়নামিক টুলবার উন্নত করা হয়েছে: এখন এটি শুধু সেই মুহূর্তে ব্যবহারযোগ্য বোতামগুলো দেখায়।",
+     "PDF-এ ডিজিটাল স্বাক্ষর ও পাওয়া PDF-এর স্বাক্ষর যাচাইয়ের সমর্থন।",
+     "PDF-এর বিদ্যমান টেক্সট সম্পাদনার সুবিধা যোগ করা হয়েছে।",
+     "অনুসন্ধান বার থেকে প্রতিস্থাপনের সমর্থন।",
+     "AI চ্যাট যোগ করা হয়েছে।",
+     "পৃষ্ঠা নম্বর লিখে পৃষ্ঠায় যাওয়া ও আগের জায়গায় ফেরার সমর্থন।",
      "অন্যান্য সমস্যার সমাধান ও উন্নতি।"
     ],
     "ur": [
-     "PDF کو پوری اسکرین پر ایک ایک صفحہ کر کے پیش کریں، اور پیشکش کے دوران لیزر پوائنٹر، قلم اور نمایاں کنندہ سے صفحے پر لکھیں۔ اب PowerPoint میں سلائیڈز دوبارہ بنانے کی ضرورت نہیں۔",
-     "اسٹکی نوٹس کا جواب دیں، اور منتخب متن پر اسٹکی نوٹ شامل کریں۔",
-     "کئی تصاویر اور اشکال کو بائیں یا مرکز میں سیدھ کر کے ترتیب دیں۔",
-     "تصاویر اور ٹیکسٹ باکس کو بھی گھمائیں۔",
-     "فہرست مضامین کے اندراجات کا درجہ بڑھا یا گھٹا کر ابواب اور حصوں کو ترتیب دیں۔",
-     "ڈائنامک ٹول بار بہتر کیا گیا: اب یہ صرف وہی بٹن دکھاتا ہے جو اس وقت استعمال کیے جا سکتے ہیں۔",
+     "ڈیجیٹل دستخط، اور موصول ہونے والی PDF کے دستخط کی جانچ۔",
+     "PDF میں پہلے سے موجود متن میں ترمیم کی سہولت۔",
+     "تلاش بار سے متن تبدیل کرنے کی سہولت۔",
+     "AI چیٹ کا اضافہ۔",
+     "صفحہ نمبر درج کر کے صفحے پر جانے اور پچھلی جگہ پر واپس آنے کی سہولت۔",
      "دیگر خرابیوں کی درستی اور بہتریاں۔"
     ],
     "la": [
-     "PDF toto velo ostende, paginam post paginam, et dum loqueris, radio indicante, calamo calamove fulgente in pagina scribe. Non iam opus est materiam in PowerPoint denuo conficere.",
-     "Schedulis adhaerentibus responde, et schedulam textui selecto adfige.",
-     "Plures imagines figurasque ad sinistram, ad medium latitudinis aliterve dirige.",
-     "Imagines quoque et capsas textus converte.",
-     "Gradum in indice capitum attolle vel demitte, ut capita et partes eorum disponas.",
-     "Tabula instrumentorum emendata est: nunc eos tantum globulos ostendit quibus tum uti potes.",
-     "Aliae correctiones et emendationes."
+     "Addita subscriptio PDF et probatio subscriptionum in PDF acceptis.",
+     "Addita facultas textum in PDF iam scriptum emendandi.",
+     "Addita facultas textum novum pro quaesito substituendi.",
+     "Additum colloquium mentis artificiosae.",
+     "Addita facultas numero scripto ad paginam eundi et illuc unde abisti redeundi.",
+     "Alia correcta et emendata."
     ],
     "grc": [
-     "Δεῖξον τὸ PDF ἐφ' ὅλου τοῦ παραπετάσματος κατὰ σελίδα, καὶ λέγων γράφε ἐπὶ τῆς σελίδος τῇ δεικτικῇ ἀκτῖνι, τῷ καλάμῳ ἢ τῷ λαμπρῷ καλάμῳ. Οὐκέτι δεῖ τὴν ὕλην ἐν PowerPoint αὖθις κατασκευάζειν.",
-     "Ἀπόκριναι τοῖς σημειώμασι, καὶ πρόσαψον σημείωμα τῷ ἐπιλεχθέντι κειμένῳ.",
-     "Πολλὰς εἰκόνας καὶ σχήματα τάξον, οἷον πρὸς τὰ ἀριστερὰ ἢ εἰς τὸ μέσον τοῦ πλάτους.",
-     "Στρέψον ἤδη καὶ εἰκόνας καὶ πλαίσια κειμένου.",
-     "Ἀναβίβασον ἢ καταβίβασον τὴν βαθμίδα ἐν τῷ πίνακι τῶν κεφαλαίων, ὥστε τάξαι τὰ κεφάλαια καὶ τὰ μέρη αὐτῶν.",
-     "Ἡ γραμμὴ τῶν ὀργάνων ἐπηνωρθώθη· νῦν μόνα δείκνυσι τὰ κομβία οἷς ἔξεστι τότε χρῆσθαι.",
-     "Ἄλλαι ἐπανορθώσεις καὶ βελτιώσεις."
+     "Προσετέθη ὑπογραφὴ τῶν PDF καὶ ἐξέτασις τῶν ὑπογραφῶν ὧν δέχῃ.",
+     "Προσετέθη τὸ διορθῶσαι τὸ ἐν τοῖς PDF ἤδη ὑπάρχον κείμενον.",
+     "Προσετέθη τὸ μεταγράψαι νέον κείμενον ἀντὶ τοῦ ζητουμένου.",
+     "Προσετέθη διάλογος τεχνητῆς νοήσεως.",
+     "Προσετέθη τὸ μεταβῆναι εἰς σελίδα διὰ τοῦ ἀριθμοῦ καὶ ἐπανελθεῖν ὅθεν μετέβης.",
+     "Καὶ ἄλλα ἐπηνωρθώθη καὶ βελτίω ἐγένετο."
     ],
     "sa": [
-     "PDF सम्पूर्णे पटे पृष्ठशः प्रदर्श्यताम्, प्रदर्शनकाले च प्रकाशसूचकेन लेखन्या दीप्तलेखन्या वा पृष्ठे लिख्यताम्। PowerPoint-इत्यत्र सामग्री पुनः न रचयितव्या।",
-     "आसक्तटिप्पणीभ्यः प्रत्युत्तरं दीयताम्, वृते पाठे च आसक्तटिप्पणी योज्यताम्।",
-     "बहूनि चित्राणि आकृतयः च वामान्ते तिर्यङ्मध्ये वा क्रमेण स्थाप्यन्ताम्।",
-     "चित्राणि पाठपेटिकाः च अपि भ्राम्यन्ताम्।",
-     "अनुक्रमणिकायां स्तरः उन्नीयताम् अवनीयतां वा, येन अध्यायाः खण्डाः च सुव्यवस्थिताः भवेयुः।",
-     "साधनपट्टिका परिष्कृता, इदानीं सा तस्मिन् क्षणे उपयोज्यानि कीलकानि एव दर्शयति।",
-     "अन्यानि संशोधनानि परिष्काराश्च।"
+     "PDF-सञ्चिकासु हस्ताक्षरकरणम्, प्राप्तासु हस्ताक्षरपरीक्षा च।",
+     "PDF-मध्ये पूर्वमेव विद्यमानस्य पाठस्य संशोधनम्।",
+     "अन्वेषणपट्टिकातः लब्धस्य पाठस्य स्थाने अन्यस्य निवेशनम्।",
+     "“कृत्रिमबुद्धिसंवादः” इति नूतना शक्तिः।",
+     "पृष्ठसङ्ख्यां लिखित्वा तत्पृष्ठगमनम्, पूर्वस्थानप्रत्यागमनं च।",
+     "अन्ये दोषपरिहाराः परिष्काराः च।"
     ],
     "da": [
-     "Præsentér PDF-filen i fuld skærm, én side ad gangen, og tegn på siden med laserpegepind, pen og overstregningstusch, mens du taler. Slut med at lave dine dias om i PowerPoint.",
-     "Svar på huskesedler, og tilføj en huskeseddel til markeret tekst.",
-     "Juster flere billeder og figurer pænt, f.eks. til venstre eller centreret.",
-     "Rotér også billeder og tekstfelter.",
-     "Hæv eller sænk niveauet for punkter i indholdsfortegnelsen, og organisér kapitler og afsnit.",
-     "Den dynamiske værktøjslinje er forbedret og viser nu kun de knapper, du kan bruge lige nu.",
+     "Digital signering af PDF-filer og kontrol af modtagne signaturer.",
+     "Redigering af eksisterende tekst i PDF-filer.",
+     "Erstatning af tekst fra søgelinjen.",
+     "Ny AI-chat.",
+     "Skift til en side via sidetal og retur til det forrige sted.",
      "Andre rettelser og forbedringer."
     ],
     "non": [
-     "ᛋᛦᚿ PDF ᛆ ᚰᛚᚢ ᛐᛁᛆᛚᛑᛁ, ᚼᚡᛂᚱᛐ ᛒᛚᛆᚦ ᛋᛂᚱ, ᚮᚴ ᚱᛁᛐᛆ ᛆ ᚦᛆᛐ ᛘᛂᚦ ᛚᛁᚮᛋᚡᛁᛋᛁ, ᛔᛂᚿᛆ ᛂᚦᛆ ᛚᛁᚮᛋᛔᛂᚿᛆ ᛘᛂᚦᛆᚿ ᚦᚢ ᛘᛅᛚᛁᚱ. ᛂᛁᚵᛁ ᚦᛆᚱᚠᛐᚢ ᛆᛐ ᚵᛂᚱᛆ ᛂᚠᚿᛁᛐ ᛆᚠ ᚿᛦᛁᚢ ᛁ PowerPoint.",
-     "ᛋᚡᛆᚱᛆ ᛋᛂᚦᛚᚢᛘ, ᚮᚴ ᛋᛂᛐ ᛋᛂᚦᛁᛚ ᛆ ᚦᛆᛐ ᛂᚱ ᚡᛆᛚᛁᛐ ᛂᚱ.",
-     "ᛁᛆᚠᚿᛆ ᛘᛆᚱᚵᛆᚱ ᛘᛦᚿᛑᛁᚱ ᚮᚴ ᛚᛁᚴᛁ ᛐᛁᛚ ᚡᛁᚿᛋᛐᚱᛁ ᛂᚦᛆ ᛁ ᛘᛁᚦᛁᚢ.",
-     "ᛋᚿᚢ ᚿᚢ ᚮᚴ ᛘᛦᚿᛑᚢᛘ ᚮᚴ ᚱᛁᛐᚱᛂᛁᛐᚢᛘ.",
-     "ᚠᚯᚱ ᚼᛚᚢᛐᛁ ᚴᛆᛔᛁᛐᚢᛚᛆᛋᚴᚱᛆᚱ ᚢᛔ ᛂᚦᛆ ᚿᛁᚦᚱ ᚢᛘ ᛋᛐᛁᚵ, ᚮᚴ ᛋᚴᛁᛔᛆ ᛋᚡᛆ ᚴᛆᛔᛁᛐᚢᛚᚢᛘ ᚮᚴ ᚵᚱᛂᛁᚿᚢᛘ ᚦᛂᛁᚱᛆ.",
-     "ᛐᚮᛚᛆᛋᛔᛁᛆᛚᛑᛁᛐ ᛒᚯᛐ, ᛋᚡᛆ ᛆᛐ ᚦᛆᛐ ᛋᛦᚿᛁᚱ ᚦᛆ ᛂᛁᚿᛆ ᚴᚿᛆᛔᛆ ᛂᚱ ᚿᛦᛐᛆ ᛘᛆ.",
-     "ᛆᚦᚱᛆᚱ ᛒᚯᛐᚱ."
+     "ᛁᚿᛋᛁᚵᛚᛆᚿ PDF, ᚮᚴ ᛋᚴᚮᚦᛆᚿ ᛁᚿᛋᛁᚵᛚᛆ ᛆ ᚦᛂᛁᛘ ᛂᚱ ᚦᚢ ᚠᛅᚱ.",
+     "ᛒᚱᛂᛦᛐᛁᚿᚵ ᚱᛁᛐᛋ ᚦᛂᛋ ᛂᚱ ᚠᛦᚱᛁᚱ ᛂᚱ ᛁ PDF.",
+     "ᛋᚴᛁᛔᛐᛁ ᚱᛁᛐᛋ ᚮᚱ ᛚᛂᛁᛐᛆᚱᛂᛁᛐᛁᚿᚢᛘ.",
+     "ᚿᛦᛐ ᚡᛂᚱᚴ, ᛂᚱ «ᛐᛆᛚ ᚡᛁᚦ ᚡᛂᛚᚡᛁᛐ» ᚼᛂᛁᛐᛁᚱ.",
+     "ᚠᚰᚱ ᛆ ᛒᛚᛆᚦ ᛂᛔᛐᛁᚱ ᛐᚰᛚᚢ ᚦᛂᛋ, ᚮᚴ ᛆᛔᛐᚱᚴᚡᛆᛘᛆ ᚦᛆᚿᚵᛆᛐ ᛂᚱ ᚦᚢ ᚡᛆᚱᛐ ᛆᚦᚱ.",
+     "ᛆᚦᚱᛆᚱ ᚢᛘᛒᚯᛐᚱ."
+    ]
+   }
+  },
+  {
+   "version": "1.1.1",
+   "notes": {
+    "ja": [
+     "「発表」機能を追加",
+     "付箋への返信と、選んだ文字への付箋の追加に対応",
+     "複数の画像や図形の整列に対応",
+     "画像とテキスト ボックスの回転に対応",
+     "目次（しおり）の項目のレベルの上げ下げに対応",
+     "ダイナミックツールバーの改良",
+     "そのほかの不具合の修正と改善"
+    ],
+    "en": [
+     "Added the Presentation feature.",
+     "Added support for replying to sticky notes and adding sticky notes to selected text.",
+     "Added support for aligning multiple images and shapes.",
+     "Added support for rotating images and text boxes.",
+     "Added support for promoting and demoting table of contents (bookmark) entries.",
+     "Improved the dynamic toolbar.",
+     "Other fixes and improvements."
+    ],
+    "zh_CN": [
+     "新增“演示”功能",
+     "支持回复便笺，以及为所选文本添加便笺",
+     "支持对齐多个图片和图形",
+     "支持旋转图片和文本框",
+     "支持提升或降低目录（书签）条目的级别",
+     "改进动态工具栏",
+     "其他问题修复和改进"
+    ],
+    "ko": [
+     "'프레젠테이션' 기능 추가",
+     "스티커 메모 회신 및 선택한 텍스트에 스티커 메모 추가 지원",
+     "여러 이미지와 도형 정렬 지원",
+     "이미지와 텍스트 상자 회전 지원",
+     "목차(책갈피) 항목의 수준 올리기·내리기 지원",
+     "동적 도구 모음 개선",
+     "그 밖의 문제 수정 및 개선"
+    ],
+    "es": [
+     "Nueva función Presentación.",
+     "Respuestas a las notas adhesivas y notas adhesivas en el texto seleccionado.",
+     "Alineación de varias imágenes y formas.",
+     "Giro de imágenes y cuadros de texto.",
+     "Aumento y disminución del nivel de las entradas de la tabla de contenido.",
+     "Barra de herramientas dinámica mejorada.",
+     "Otras correcciones y mejoras."
+    ],
+    "fr": [
+     "Nouvelle fonction Présentation.",
+     "Réponse aux pense-bêtes et ajout d'un pense-bête au texte sélectionné.",
+     "Alignement de plusieurs images et formes.",
+     "Rotation des images et des zones de texte.",
+     "Hausse et abaissement du niveau des entrées du sommaire.",
+     "Barre d'outils dynamique améliorée.",
+     "Autres corrections et améliorations."
+    ],
+    "ru": [
+     "Новая функция «Презентация».",
+     "Ответы на записки и добавление записки к выделенному тексту.",
+     "Выравнивание нескольких изображений и фигур.",
+     "Поворот изображений и текстовых полей.",
+     "Повышение и понижение уровня пунктов оглавления (закладок).",
+     "Улучшенная динамическая панель инструментов.",
+     "Прочие исправления и улучшения."
+    ],
+    "ar": [
+     "إضافة ميزة «العرض التقديمي».",
+     "دعم الرد على الملاحظات الملصقة، وإضافة ملاحظة ملصقة إلى النص المحدد.",
+     "دعم محاذاة عدة صور وأشكال.",
+     "دعم تدوير الصور ومربعات النص.",
+     "دعم ترقية عناصر جدول المحتويات (الإشارات المرجعية) وتخفيضها.",
+     "تحسين شريط الأدوات الديناميكي.",
+     "إصلاحات وتحسينات أخرى."
+    ],
+    "de": [
+     "Neue Funktion „Präsentation“.",
+     "Antworten auf Kurznotizen und Kurznotizen zu ausgewähltem Text.",
+     "Ausrichten mehrerer Bilder und Formen.",
+     "Drehen von Bildern und Textfeldern.",
+     "Höher- und Tieferstufen von Einträgen im Inhaltsverzeichnis (Lesezeichen).",
+     "Verbesserte dynamische Symbolleiste.",
+     "Weitere Fehlerbehebungen und Verbesserungen."
+    ],
+    "pt_BR": [
+     "Novo recurso Apresentação.",
+     "Respostas a notas autoadesivas e notas autoadesivas no texto selecionado.",
+     "Alinhamento de várias imagens e formas.",
+     "Rotação de imagens e caixas de texto.",
+     "Promoção e rebaixamento de entradas do sumário.",
+     "Barra de ferramentas dinâmica aprimorada.",
+     "Outras correções e melhorias."
+    ],
+    "pt_PT": [
+     "Nova funcionalidade Apresentação.",
+     "Respostas a notas autocolantes e notas autocolantes no texto selecionado.",
+     "Alinhamento de várias imagens e formas.",
+     "Rotação de imagens e caixas de texto.",
+     "Aumento e diminuição do nível das entradas do índice.",
+     "Barra de ferramentas dinâmica melhorada.",
+     "Outras correções e melhorias."
+    ],
+    "hi": [
+     "प्रस्तुति सुविधा जोड़ी गई.",
+     "स्टिकी नोट के उत्तर और चुने गए टेक्स्ट पर स्टिकी नोट जोड़ने का समर्थन.",
+     "कई छवियों और आकृतियों को संरेखित करने का समर्थन.",
+     "छवियों और टेक्स्ट बॉक्स को घुमाने का समर्थन.",
+     "सामग्री तालिका (बुकमार्क) की प्रविष्टियों का स्तर बढ़ाने और घटाने का समर्थन.",
+     "डायनैमिक टूलबार में सुधार.",
+     "अन्य समस्याओं का समाधान और सुधार."
+    ],
+    "bn": [
+     "উপস্থাপনা বৈশিষ্ট্য যোগ করা হয়েছে।",
+     "স্টিকি নোটে উত্তর ও নির্বাচিত টেক্সটে স্টিকি নোট যোগের সমর্থন।",
+     "একাধিক ছবি ও আকৃতি সারিবদ্ধ করার সমর্থন।",
+     "ছবি ও টেক্সট বক্স ঘোরানোর সমর্থন।",
+     "সূচিপত্রের (বুকমার্ক) এন্ট্রির স্তর বাড়ানো ও কমানোর সমর্থন।",
+     "ডায়নামিক টুলবারের উন্নতি।",
+     "অন্যান্য সমস্যার সমাধান ও উন্নতি।"
+    ],
+    "ur": [
+     "پیشکش کی خصوصیت کا اضافہ۔",
+     "اسٹکی نوٹس کا جواب دینے اور منتخب متن پر اسٹکی نوٹ شامل کرنے کی سہولت۔",
+     "کئی تصاویر اور اشکال کو سیدھ میں لانے کی سہولت۔",
+     "تصاویر اور ٹیکسٹ باکس کو گھمانے کی سہولت۔",
+     "فہرست مضامین کے اندراجات کا درجہ بڑھانے اور گھٹانے کی سہولت۔",
+     "ڈائنامک ٹول بار میں بہتری۔",
+     "دیگر خرابیوں کی درستی اور بہتریاں۔"
+    ],
+    "la": [
+     "Addita demonstratio, qua PDF toto velo ostenditur.",
+     "Addita facultas schedulis adhaerentibus respondendi et schedulam textui electo affigendi.",
+     "Addita facultas plures imagines figurasque simul dirigendi.",
+     "Addita facultas capsas textus et imagines vertendi.",
+     "Addita facultas gradum in indice capitum attollendi ac demittendi.",
+     "Tabula instrumentorum cuique operi aptior facta.",
+     "Alia correcta et emendata."
+    ],
+    "grc": [
+     "Προσετέθη ἐπίδειξις τῶν PDF ἐφ’ ὅλου τοῦ παραπετάσματος.",
+     "Προσετέθη τὸ ἀποκρίνασθαι πρὸς τὰ σημειώματα καὶ σημείωμα προσάψαι τῷ ἐπειλεγμένῳ κειμένῳ.",
+     "Προσετέθη παράταξις πλειόνων εἰκόνων καὶ σχημάτων.",
+     "Προσετέθη στροφὴ τῶν εἰκόνων καὶ τῶν πλαισίων κειμένου.",
+     "Προσετέθη τὸ ἀναβιβάσαι καὶ καταβιβάσαι τὴν βαθμίδα ἐν τῷ πίνακι τῶν κεφαλαίων.",
+     "Ἡ γραμμὴ τῶν ὀργάνων ἐπιτηδειοτέρα ἐγένετο πρὸς ἕκαστον ἔργον.",
+     "Καὶ ἄλλα ἐπηνωρθώθη καὶ βελτίω ἐγένετο."
+    ],
+    "sa": [
+     "“प्रदर्शनम्” इति नूतना शक्तिः।",
+     "आसक्तटिप्पणीनां प्रत्युत्तराणि, वृते पाठे योजनं च।",
+     "बहूनां चित्राणाम् आकृतीनां च स्थानविन्यासः।",
+     "चित्राणां पाठपेटिकानां च भ्रमणम्।",
+     "अनुक्रमणिकायां स्तरस्य उन्नयनम् अवनयनं च।",
+     "साधनपट्टिकायाः परिष्कारः।",
+     "अन्ये दोषपरिहाराः परिष्काराः च।"
+    ],
+    "da": [
+     "Ny funktion: Præsentation.",
+     "Svar på huskesedler og huskesedler til markeret tekst.",
+     "Justering af flere billeder og figurer.",
+     "Rotation af billeder og tekstfelter.",
+     "Hævning og sænkning af niveauet for punkter i indholdsfortegnelsen (bogmærker).",
+     "Forbedret dynamisk værktøjslinje.",
+     "Andre rettelser og forbedringer."
+    ],
+    "non": [
+     "ᚿᛦᛐ ᚡᛂᚱᚴ, ᛂᚱ «ᛋᛦᚿᛁᚿᚵ» ᚼᛂᛁᛐᛁᚱ.",
+     "ᛋᚡᚰᚱ ᚡᛂᛁᛐ ᛋᛂᚦᛚᚢᛘ, ᚮᚴ ᛋᛂᚦᛚᛆᚱ ᛆ ᚡᚰᛚᛑᚢ ᚱᛁᛐᛁ.",
+     "ᛁᚰᚠᚿ ᛋᚴᛁᛔᛆᚿ ᛘᛆᚱᚵᚱᛆ ᛘᛦᚿᛑᛆ ᚮᚴ ᛚᛁᚴᛁᛆ.",
+     "ᛋᚿᚢᚿᛁᚿᚵ ᛘᛦᚿᛑᛆ ᚮᚴ ᚱᛁᛐᚱᛂᛁᛐᛆ.",
+     "ᚠᚯᚱᛋᛚᛆ ᚢᛔ ᚮᚴ ᚿᛁᚦᚱ ᚢᛘ ᛋᛐᛁᚵ ᛁ ᚴᛆᛔᛁᛐᚢᛚᛆᛋᚴᚱᛆ.",
+     "ᛒᛂᛐᚱᛆ ᛐᚮᛚᛆᛋᛔᛁᛆᛚᛑ.",
+     "ᛆᚦᚱᛆᚱ ᚢᛘᛒᚯᛐᚱ."
     ]
    }
   },
@@ -181,194 +338,194 @@
    "version": "1.1.0",
    "notes": {
     "ja": [
-     "PDF を Word・PowerPoint・Excel に変換できるようになりました。",
-     "目次（しおり）を追加・編集できるようになりました。",
-     "OCR（文字認識）で読み取る言語を選べるようになりました。",
-     "注釈フィルターで、ハイライトや付箋を種類や色で絞り込めるようになりました。",
-     "画像や図形の複製や、大きさ・角度の数値での指定ができるようになりました。",
-     "アプリの中で更新の履歴を見て、新しい版があるかを確かめられるようになりました。",
-     "各言語の表示を見直し、保存や変換の不具合を直しました。",
-     "このアプリを最初に有償購入してくれたのはデンマークの方でした。彼または彼女への最大限の感謝の印にデンマーク語とその祖先の古ノルド語対応をしました。"
+     "Word・PowerPoint・Excel への変換に対応",
+     "目次（しおり）の追加・編集に対応",
+     "OCR（文字認識）で読み取る言語の選択に対応",
+     "「注釈フィルター」を追加",
+     "画像や図形の複製と、大きさ・角度の数値での指定に対応",
+     "アプリ内での更新の履歴の表示と、新しい版の確認に対応",
+     "各言語の表示の見直しと、保存・変換の不具合の修正",
+     "最初に有償購入してくれたデンマークの方への最大限の感謝の印に、デンマーク語とその祖先の古ノルド語に対応"
     ],
     "en": [
-     "Convert PDFs to Word, PowerPoint and Excel.",
-     "Add and edit bookmarks (table of contents entries).",
-     "Choose the languages OCR recognizes.",
-     "Annotation filter: narrow highlights and notes by type and color.",
-     "Duplicate pictures and shapes, and set their exact size and angle.",
-     "See the update history and check for a newer version from within the app.",
+     "Added support for converting to Word, PowerPoint and Excel.",
+     "Added support for adding and editing the table of contents (bookmarks).",
+     "Added support for choosing which languages OCR (text recognition) reads.",
+     "Added the annotation filter.",
+     "Added support for duplicating images and shapes and entering their size and angle as numbers.",
+     "Added support for viewing the update history and checking for a new version in the app.",
      "Refined the wording in every language and fixed issues with saving and conversion.",
-     "The first person to buy this app was from Denmark. As a token of my deepest gratitude to him or her, I added Danish and its ancestor, Old Norse."
+     "Added Danish and its ancestor, Old Norse, as a token of my deepest gratitude to the person from Denmark who was the first to buy this app."
     ],
     "zh_CN": [
-     "可将 PDF 转换为 Word、PowerPoint 和 Excel。",
-     "可添加和编辑书签（目录条目）。",
-     "可选择 OCR 识别的语言。",
-     "批注筛选器：按类型和颜色筛选突出显示和便笺。",
-     "可复制图片和图形，并精确设置其大小和角度。",
-     "可在应用内查看更新历史记录，并检查是否有新版本。",
-     "改进了所有语言的文字，并修复了保存和转换时的问题。",
-     "第一位付费购买本应用的是一位丹麦用户。为了向他或她表达最深切的感谢，我为本应用加入了丹麦语及其祖先语言古诺尔斯语。"
+     "支持转换为 Word、PowerPoint 和 Excel",
+     "支持添加和编辑目录（书签）",
+     "支持选择 OCR（文字识别）的识别语言",
+     "新增“批注筛选器”",
+     "支持为图片和图形创建副本，以及以数值指定大小和角度",
+     "支持在应用内查看更新历史记录和检查更新",
+     "改进各语言的界面文字，修复保存和转换时的问题",
+     "新增丹麦语及其祖先语言古诺尔斯语，谨以此向第一位付费购买本应用的丹麦用户致以最深切的感谢"
     ],
     "ko": [
-     "PDF를 Word, PowerPoint, Excel로 변환할 수 있습니다.",
-     "책갈피(목차 항목)를 추가하고 편집할 수 있습니다.",
-     "OCR로 인식할 언어를 선택할 수 있습니다.",
-     "주석 필터: 강조 표시와 스티커 메모를 종류와 색으로 걸러 볼 수 있습니다.",
-     "이미지와 도형을 복제하고 크기와 각도를 정확하게 지정할 수 있습니다.",
-     "앱 안에서 업데이트 기록을 보고 새 버전이 있는지 확인할 수 있습니다.",
-     "모든 언어의 문구를 다듬고 저장과 변환 문제를 해결했습니다.",
-     "이 앱을 처음으로 유료 구매해 주신 분은 덴마크 분이었습니다. 그분께 최대한의 감사를 전하고자 덴마크어와 그 조상인 고대 노르드어를 지원하게 되었습니다."
+     "Word, PowerPoint, Excel로 변환 지원",
+     "목차(책갈피) 추가 및 편집 지원",
+     "OCR(문자 인식)로 인식할 언어 선택 지원",
+     "'주석 필터' 추가",
+     "이미지와 도형 복제, 크기와 각도의 숫자 지정 지원",
+     "앱 안에서 업데이트 기록 보기 및 업데이트 확인 지원",
+     "각 언어의 표시 문구 재검토, 저장 및 변환 문제 수정",
+     "처음으로 유료 구매해 주신 덴마크 분께 최대한의 감사를 담아 덴마크어와 그 조상인 고대 노르드어 지원"
     ],
     "es": [
-     "Convierte PDF a Word, PowerPoint y Excel.",
-     "Añade y edita marcadores (entradas de la tabla de contenido).",
-     "Elige los idiomas que reconoce el OCR.",
-     "Filtro de anotaciones: filtra resaltados y notas adhesivas por tipo y color.",
-     "Duplica imágenes y formas, y define con precisión su tamaño y su ángulo.",
-     "Consulta el historial de actualizaciones y busca una versión nueva desde la propia aplicación.",
-     "Textos revisados en todos los idiomas y errores corregidos al guardar y convertir.",
-     "La primera persona que compró esta aplicación era de Dinamarca. Como muestra de mi más profundo agradecimiento hacia él o ella, he añadido el danés y su antepasado, el nórdico antiguo."
+     "Conversión a Word, PowerPoint y Excel.",
+     "Creación y edición de la tabla de contenido (marcadores).",
+     "Elección de los idiomas que reconoce el OCR.",
+     "Nuevo filtro de anotaciones.",
+     "Duplicación de imágenes y formas, y tamaño y ángulo exactos con valores numéricos.",
+     "Historial de actualizaciones y búsqueda de versiones nuevas en la propia aplicación.",
+     "Textos revisados en todos los idiomas y correcciones al guardar y convertir.",
+     "Danés y su antepasado, el nórdico antiguo, como muestra de mi más profundo agradecimiento a la primera persona que compró esta aplicación, procedente de Dinamarca."
     ],
     "fr": [
      "Conversion des PDF en Word, PowerPoint et Excel.",
      "Ajout et modification de signets (entrées du sommaire).",
      "Choix des langues reconnues par l'OCR.",
-     "Filtre d'annotations : surlignages et pense-bêtes filtrés par type et par couleur.",
-     "Duplication des images et des formes, et réglage précis de leur taille et de leur angle.",
-     "Historique des mises à jour et recherche d'une nouvelle version depuis l'application.",
-     "Textes revus dans toutes les langues et corrections lors de l'enregistrement et de la conversion.",
-     "La toute première personne à acheter cette application venait du Danemark. En témoignage de ma plus profonde gratitude envers elle, j'ai ajouté le danois et son ancêtre, le vieux norrois."
+     "Nouveau filtre d'annotations.",
+     "Duplication des images et des formes, et saisie numérique de leur taille et de leur angle.",
+     "Historique des mises à jour et recherche d'une nouvelle version dans l'application.",
+     "Textes revus dans toutes les langues et corrections de l'enregistrement et de la conversion.",
+     "Ajout du danois et de son ancêtre, le vieux norrois, en témoignage de ma plus profonde gratitude envers la toute première personne à avoir acheté cette application, venue du Danemark."
     ],
     "ru": [
      "Преобразование PDF в Word, PowerPoint и Excel.",
-     "Добавление и изменение закладок (пунктов оглавления).",
+     "Добавление и изменение оглавления (закладок).",
      "Выбор языков для распознавания текста (OCR).",
-     "Фильтр аннотаций: выделения и записки можно отбирать по типу и цвету.",
-     "Дублирование изображений и фигур и точная настройка их размера и угла.",
+     "Новый фильтр аннотаций.",
+     "Дублирование изображений и фигур и ввод их размера и угла числами.",
      "Журнал обновлений и проверка новой версии прямо в приложении.",
-     "Обновлены тексты на всех языках и исправлены ошибки при сохранении и преобразовании.",
-     "Первым покупателем этого приложения стал человек из Дании. В знак глубочайшей благодарности ему или ей в приложение добавлены датский язык и его предок — древнескандинавский."
+     "Пересмотр текстов на всех языках и исправление ошибок сохранения и преобразования.",
+     "Датский язык и его предок — древнескандинавский — в знак моей глубочайшей благодарности человеку из Дании, который первым купил это приложение."
     ],
     "ar": [
-     "حوّل ملفات PDF إلى Word وPowerPoint وExcel.",
-     "أضف الإشارات المرجعية (عناصر جدول المحتويات) وحرّرها.",
-     "اختر اللغات التي يتعرف عليها OCR.",
-     "عامل تصفية التعليقات: قم بتصفية التمييزات والملاحظات الملصقة حسب النوع واللون.",
-     "كرّر الصور والأشكال، وحدّد حجمها وزاويتها بدقة.",
-     "اطّلع على سجل التحديثات وتحقق من وجود إصدار أحدث من داخل التطبيق.",
-     "تحسين النصوص في جميع اللغات وإصلاح مشكلات الحفظ والتحويل.",
-     "كان أول من اشترى هذا التطبيق شخصاً من الدنمارك. وتعبيراً عن أعمق امتناني له أو لها، أضفت اللغة الدنماركية وسلفها اللغة النوردية القديمة."
+     "دعم التحويل إلى Word وPowerPoint وExcel.",
+     "دعم إضافة جدول المحتويات (الإشارات المرجعية) وتحريره.",
+     "دعم اختيار اللغات التي يتعرف عليها OCR (التعرف الضوئي على الحروف).",
+     "إضافة «عامل تصفية التعليقات».",
+     "دعم تكرار الصور والأشكال، وإدخال حجمها وزاويتها بالأرقام.",
+     "دعم عرض سجل التحديثات والتحقق من وجود إصدار جديد من داخل التطبيق.",
+     "مراجعة النصوص في جميع اللغات، وإصلاح أخطاء الحفظ والتحويل.",
+     "دعم اللغة الدنماركية وسلفها اللغة النوردية القديمة، تعبيراً عن أعمق امتناني لأول من اشترى هذا التطبيق، وهو شخص من الدنمارك."
     ],
     "de": [
-     "PDFs in Word, PowerPoint und Excel umwandeln.",
-     "Lesezeichen (Einträge im Inhaltsverzeichnis) hinzufügen und bearbeiten.",
-     "Die Sprachen für die Texterkennung (OCR) auswählen.",
-     "Anmerkungsfilter: Hervorhebungen und Kurznotizen nach Typ und Farbe filtern.",
-     "Bilder und Formen duplizieren und ihre Größe und ihren Winkel genau festlegen.",
-     "Den Updateverlauf direkt in der App ansehen und nach einer neueren Version suchen.",
+     "Umwandeln in Word, PowerPoint und Excel.",
+     "Hinzufügen und Bearbeiten des Inhaltsverzeichnisses (Lesezeichen).",
+     "Auswahl der Sprachen für die OCR (Texterkennung).",
+     "Neuer Anmerkungsfilter.",
+     "Duplizieren von Bildern und Formen sowie genaue Eingabe von Größe und Winkel.",
+     "Updateverlauf und Suche nach neuen Versionen direkt in der App.",
      "Überarbeitete Texte in allen Sprachen und behobene Fehler beim Speichern und Umwandeln.",
-     "Die erste Person, die diese App gekauft hat, kam aus Dänemark. Als Zeichen meiner tiefsten Dankbarkeit ihm oder ihr gegenüber habe ich Dänisch und seinen Vorfahren, das Altnordische, hinzugefügt."
+     "Dänisch und sein Vorfahr, das Altnordische – als Zeichen meiner tiefsten Dankbarkeit gegenüber der Person aus Dänemark, die diese App als Allererste gekauft hat."
     ],
     "pt_BR": [
-     "Converta PDFs para Word, PowerPoint e Excel.",
-     "Adicione e edite marcadores (entradas do sumário).",
-     "Escolha os idiomas que o OCR reconhece.",
-     "Filtro de anotações: filtre realces e notas autoadesivas por tipo e cor.",
-     "Duplique imagens e formas e defina com precisão o tamanho e o ângulo delas.",
-     "Veja o histórico de atualizações e verifique se há uma versão nova no próprio aplicativo.",
+     "Conversão para Word, PowerPoint e Excel.",
+     "Criação e edição do sumário (indicadores).",
+     "Escolha dos idiomas reconhecidos pelo OCR.",
+     "Novo filtro de anotações.",
+     "Duplicação de imagens e formas, e tamanho e ângulo definidos por valores numéricos.",
+     "Histórico de atualizações e verificação de novas versões no próprio aplicativo.",
      "Textos revisados em todos os idiomas e correções ao salvar e converter.",
-     "A primeira pessoa a comprar este aplicativo era da Dinamarca. Como sinal da minha mais profunda gratidão a ele ou ela, adicionei o dinamarquês e seu ancestral, o nórdico antigo."
+     "Dinamarquês e seu ancestral, o nórdico antigo, como sinal da minha mais profunda gratidão à primeira pessoa a comprar este aplicativo, vinda da Dinamarca."
     ],
     "pt_PT": [
-     "Converta PDFs para Word, PowerPoint e Excel.",
-     "Adicione e edite marcadores (entradas do índice).",
-     "Escolha os idiomas que o OCR reconhece.",
-     "Filtro de anotações: filtre realces e notas autocolantes por tipo e cor.",
-     "Duplique imagens e formas e defina com precisão o respetivo tamanho e ângulo.",
-     "Consulte o histórico de atualizações e procure uma nova versão na própria aplicação.",
+     "Conversão para Word, PowerPoint e Excel.",
+     "Criação e edição do índice (marcadores).",
+     "Escolha dos idiomas reconhecidos pelo OCR.",
+     "Novo filtro de anotações.",
+     "Duplicação de imagens e formas, e tamanho e ângulo definidos por valores numéricos.",
+     "Histórico de atualizações e procura de novas versões na própria aplicação.",
      "Textos revistos em todos os idiomas e correções ao guardar e converter.",
-     "A primeira pessoa a comprar esta aplicação era da Dinamarca. Como sinal da minha mais profunda gratidão para com ele ou ela, adicionei o dinamarquês e o seu antepassado, o nórdico antigo."
+     "Dinamarquês e o seu antepassado, o nórdico antigo, como sinal da minha mais profunda gratidão para com a primeira pessoa a comprar esta aplicação, vinda da Dinamarca."
     ],
     "hi": [
-     "PDF को Word, PowerPoint और Excel में बदलें.",
-     "बुकमार्क (सामग्री तालिका की प्रविष्टियाँ) जोड़ें और संपादित करें.",
-     "वे भाषाएँ चुनें जिन्हें OCR पहचानता है.",
-     "टिप्पणी फ़िल्टर: हाइलाइट और स्टिकी नोट को प्रकार और रंग के अनुसार फ़िल्टर करें.",
-     "चित्रों और आकृतियों की प्रतिलिपि बनाएँ और उनका आकार और कोण सटीक रूप से तय करें.",
-     "ऐप में ही अपडेट इतिहास देखें और नए संस्करण की जाँच करें.",
-     "सभी भाषाओं के टेक्स्ट बेहतर किए गए और सहेजने व बदलने की समस्याएँ ठीक की गईं.",
-     "इस ऐप को सबसे पहले खरीदने वाले व्यक्ति डेनमार्क से थे. उनके प्रति अपनी गहरी कृतज्ञता के प्रतीक के रूप में, मैंने डेनिश भाषा और उसकी पूर्वज, प्राचीन नॉर्स भाषा, जोड़ी हैं."
+     "Word, PowerPoint और Excel में रूपांतरण का समर्थन.",
+     "सामग्री तालिका (बुकमार्क) जोड़ने और संपादित करने का समर्थन.",
+     "OCR (टेक्स्ट पहचान) की भाषाएँ चुनने का समर्थन.",
+     "टिप्पणी फ़िल्टर जोड़ा गया.",
+     "छवियों और आकृतियों का डुप्लिकेट बनाने और उनका आकार व कोण संख्या में तय करने का समर्थन.",
+     "ऐप में ही अपडेट इतिहास देखने और नए संस्करण की जाँच का समर्थन.",
+     "सभी भाषाओं के टेक्स्ट की समीक्षा, और सहेजने व रूपांतरण की समस्याओं का समाधान.",
+     "इस ऐप को सबसे पहले ख़रीदने वाले डेनमार्क के व्यक्ति के प्रति मेरी गहरी कृतज्ञता के प्रतीक के रूप में, डेनिश और उसकी पूर्वज प्राचीन नॉर्स भाषा का समर्थन."
     ],
     "bn": [
-     "PDF-কে Word, PowerPoint ও Excel-এ রূপান্তর করুন।",
-     "বুকমার্ক (সূচিপত্রের এন্ট্রি) যোগ ও সম্পাদনা করুন।",
-     "OCR যে ভাষাগুলো শনাক্ত করবে, সেগুলো বেছে নিন।",
-     "মন্তব্য ফিল্টার: হাইলাইট ও স্টিকি নোটকে ধরন ও রং অনুযায়ী ফিল্টার করুন।",
-     "ছবি ও আকৃতির প্রতিলিপি তৈরি করুন এবং এগুলোর আকার ও কোণ নিখুঁতভাবে নির্ধারণ করুন।",
-     "অ্যাপের ভেতরেই আপডেটের ইতিহাস দেখুন এবং নতুন সংস্করণ আছে কিনা যাচাই করুন।",
-     "সব ভাষার লেখা উন্নত করা হয়েছে এবং সংরক্ষণ ও রূপান্তরের সমস্যা ঠিক করা হয়েছে।",
-     "এই অ্যাপটি প্রথম যিনি কিনেছিলেন, তিনি ডেনমার্কের মানুষ। তাঁর প্রতি গভীরতম কৃতজ্ঞতার নিদর্শন হিসেবে আমি ড্যানিশ ভাষা এবং তার পূর্বসূরি প্রাচীন নর্স ভাষা যোগ করেছি।"
+     "Word, PowerPoint ও Excel-এ রূপান্তরের সমর্থন।",
+     "সূচিপত্র (বুকমার্ক) যোগ ও সম্পাদনার সমর্থন।",
+     "OCR (টেক্সট শনাক্তকরণ)-এর ভাষা বেছে নেওয়ার সমর্থন।",
+     "মন্তব্য ফিল্টার যোগ করা হয়েছে।",
+     "ছবি ও আকৃতির প্রতিলিপি তৈরি এবং সংখ্যা দিয়ে আকার ও কোণ নির্ধারণের সমর্থন।",
+     "অ্যাপের ভেতরেই আপডেটের ইতিহাস দেখা ও নতুন সংস্করণ যাচাইয়ের সমর্থন।",
+     "সব ভাষার লেখা পর্যালোচনা এবং সংরক্ষণ ও রূপান্তরের সমস্যার সমাধান।",
+     "এই অ্যাপটি প্রথম যিনি কিনেছিলেন, ডেনমার্কের সেই মানুষটির প্রতি আমার গভীরতম কৃতজ্ঞতার নিদর্শন হিসেবে ড্যানিশ ও তার পূর্বসূরি প্রাচীন নর্স ভাষার সমর্থন।"
     ],
     "ur": [
-     "PDF کو Word، PowerPoint اور Excel میں تبدیل کریں۔",
-     "بُک مارکس (فہرست مضامین کے اندراجات) شامل کریں اور ان میں ترمیم کریں۔",
-     "وہ زبانیں منتخب کریں جنہیں OCR پہچانے۔",
-     "تبصروں کا فلٹر: نمایاں کاری اور اسٹکی نوٹس کو قسم اور رنگ کے لحاظ سے فلٹر کریں۔",
-     "تصاویر اور اشکال کی نقل بنائیں اور ان کا سائز اور زاویہ درست طور پر طے کریں۔",
-     "ایپ کے اندر ہی اپ ڈیٹ کی سرگزشت دیکھیں اور نئے ورژن کی جانچ کریں۔",
-     "تمام زبانوں کی عبارتیں بہتر کی گئیں اور محفوظ کرنے اور تبدیل کرنے کے مسائل حل کیے گئے۔",
-     "اس ایپ کو سب سے پہلے خریدنے والے ڈنمارک سے تھے۔ ان کے لیے انتہائی شکرگزاری کے اظہار کے طور پر ڈینش زبان اور اس کی آبائی زبان، قدیم نارس، شامل کی گئی ہیں۔"
+     "PDF کو Word، PowerPoint اور Excel میں تبدیل کرنے کی سہولت۔",
+     "فہرست مضامین (بک مارکس) شامل کرنے اور اس میں ترمیم کی سہولت۔",
+     "OCR میں پہچانی جانے والی زبانوں کا انتخاب۔",
+     "تبصروں کے فلٹر کا اضافہ۔",
+     "تصاویر اور اشکال کی نقل بنانے، اور ان کا سائز اور زاویہ عدد سے طے کرنے کی سہولت۔",
+     "ایپ کے اندر اپ ڈیٹ کی سرگزشت دیکھنے اور اپ ڈیٹس کی جانچ کی سہولت۔",
+     "تمام زبانوں کی عبارتوں کا جائزہ، اور محفوظ کرنے اور تبدیل کرنے کے مسائل کی درستی۔",
+     "ڈنمارک سے ہونے والی اس ایپ کی سب سے پہلی خریداری پر، خریدار کے لیے میری انتہائی شکرگزاری کے اظہار کے طور پر، ڈینش اور اس کی آبائی زبان قدیم نارس کا اضافہ۔"
     ],
     "la": [
-     "PDF in Word, PowerPoint vel Excel converte.",
-     "Indicem capitum adde et muta.",
-     "Linguas elige quas OCR legat.",
-     "Cribro adnotationum illuminationes et schedulas genere et colore secerne.",
-     "Imagines et figuras duplica, earumque magnitudinem et angulum numeris statue.",
-     "Seriem editionum in ipso instrumento vide, et quaere num nova editio sit.",
-     "Verba in omnibus linguis emendata sunt, et vitia in servando convertendoque correcta.",
-     "Qui primus hoc instrumentum emit, e Dania erat. In signum summae gratiae erga eum eamve linguam Danicam eiusque parentem, linguam Norrenam antiquam, addidi."
+     "Addita facultas PDF in Word, PowerPoint, Excel convertendi.",
+     "Addita facultas indicem capitum conficiendi et mutandi.",
+     "Addita facultas linguas ad OCR eligendi.",
+     "Addita facultas adnotationes secundum genus et colorem secernendi.",
+     "Addita facultas imagines figurasque duplicandi et magnitudinem angulumque earum numeris constituendi.",
+     "Addita facultas seriem editionum in ipso instrumento inspiciendi et novam editionem quaerendi.",
+     "Verba in omnibus linguis emendata, et vitia in servando convertendoque correcta.",
+     "Addita lingua Danica eiusque parens, lingua Norrena antiqua, signum gratissimi animi mei erga hominem e Dania qui primus hoc instrumentum emit."
     ],
     "grc": [
-     "Μετάβαλλε PDF εἰς Word, PowerPoint ἢ Excel.",
-     "Πρόσθες τὸν πίνακα τῶν κεφαλαίων καὶ διόρθωσον.",
-     "Αἱροῦ τὰς γλώσσας ἃς τὸ OCR ἀναγνώσεται.",
-     "Τῷ ἠθμῷ τῶν σχολίων διάκρινε τὰς ἐπισημάνσεις καὶ τὰ σημειώματα κατὰ γένος καὶ χρῶμα.",
-     "Διπλασίαζε τὰς εἰκόνας καὶ τὰ σχήματα, καὶ τὸ μέγεθος καὶ τὴν γωνίαν αὐτῶν ἀριθμοῖς τάττε.",
-     "Ἐν αὐτῷ τῷ ὀργάνῳ ὅρα τὴν ἱστορίαν τῶν ἐκδόσεων, καὶ ζήτει εἰ νεωτέρα ἔκδοσις ἔστιν.",
-     "Τὰ ῥήματα ἐν πάσαις ταῖς γλώσσαις διωρθώθη, καὶ τὰ περὶ τὴν φυλακὴν καὶ τὴν μεταβολὴν ἁμαρτήματα ἐπηνωρθώθη.",
-     "Ὁ πρῶτος ὠνησάμενος τόδε τὸ ὄργανον ἐκ Δανίας ἦν. Σημεῖον δὲ τῆς μεγίστης πρὸς αὐτὸν ἢ αὐτὴν χάριτος τὴν Δανικὴν γλῶσσαν καὶ τὴν πρόγονον αὐτῆς, τὴν παλαιὰν Νορρηνικήν, προσέθηκα."
+     "Προσετέθη μεταβολὴ τῶν PDF εἰς Word καὶ PowerPoint καὶ Excel.",
+     "Προσετέθη τὸ ποιῆσαι καὶ μεταβαλεῖν τὸν πίνακα τῶν κεφαλαίων.",
+     "Προσετέθη αἵρεσις τῶν γλωττῶν τοῦ OCR.",
+     "Προσετέθη διάκρισις τῶν σχολίων κατὰ γένος καὶ χρῶμα.",
+     "Προσετέθη τὸ διπλασιάσαι εἰκόνας καὶ σχήματα καὶ ἀριθμοῖς ὁρίσαι τὸ μέγεθος καὶ τὴν γωνίαν αὐτῶν.",
+     "Προσετέθη ἐν αὐτῷ τῷ ὀργάνῳ ἱστορία τῶν ἐκδόσεων καὶ ζήτησις νεωτέρας ἐκδόσεως.",
+     "Τὰ ῥήματα ἐν πάσαις ταῖς γλώτταις διωρθώθη, καὶ τὰ ἐν τῷ φυλάττειν καὶ μεταβάλλειν ἁμαρτήματα ἐπηνωρθώθη.",
+     "Προσετέθη ἡ Δανικὴ γλῶττα καὶ ἡ πρόγονος αὐτῆς, ἡ παλαιὰ Νορρηνική, σημεῖον τῆς μεγίστης χάριτος ἣν ἔχω ἀνδρὶ ἢ γυναικὶ ἐκ Δανίας ὑπὲρ τῆς πρώτης ὠνῆς τοῦδε τοῦ ὀργάνου."
     ],
     "sa": [
-     "PDF Word, PowerPoint, Excel वा इति रूपेषु परिवर्त्यताम्।",
-     "अनुक्रमणिका योज्यतां संशोध्यतां च।",
-     "OCR-इत्यनेन पठनीयाः भाषाः व्रियन्ताम्।",
-     "टिप्पणीचालन्या उद्दीपनानि आसक्तटिप्पण्यः च प्रकारेण वर्णेन च विविच्यन्ताम्।",
-     "चित्राणि आकृतयः च द्विगुणीक्रियन्ताम्, तेषां परिमाणं कोणः च सङ्ख्याभिः निर्दिश्येताम्।",
-     "साधनस्य अन्तः एव संस्करणानाम् इतिहासः दृश्यताम्, नूतनं संस्करणम् अस्ति न वेति च अन्विष्यताम्।",
-     "सर्वासु भाषासु वचनानि संशोधितानि, रक्षणे परिवर्तने च दोषाः निवारिताः।",
-     "अस्य साधनस्य प्रथमः क्रेता डेन्मार्कदेशीयः आसीत्। तस्मै तस्यै वा परमकृतज्ञतायाः चिह्नरूपेण डेनिशभाषा तस्याः पूर्वजा प्राचीननॉर्सभाषा च योजिते।"
+     "PDF-सञ्चिकानां Word-PowerPoint-Excel-रूपेण परिवर्तनम्।",
+     "अनुक्रमणिकायाः योजनं संशोधनं च।",
+     "OCR-अर्थं भाषाणां वरणम्।",
+     "प्रकारेण वर्णेन च टिप्पणीनां विवेचनम्।",
+     "चित्राणाम् आकृतीनां च प्रतिकृतयः, आकारस्य कोणस्य च अङ्कैः निर्देशः।",
+     "साधने एव संस्करणानाम् इतिहासः, नूतनसंस्करणान्वेषणं च।",
+     "सर्वासु भाषासु वचनानां परिष्कारः, रक्षणे परिवर्तने च दोषपरिहारः।",
+     "डेन्मार्कभाषा तस्याः जननी प्राचीननोर्सभाषा च, येन डेन्मार्कदेशीयेन जनेन इदं साधनं प्रथमं क्रीतम्, तस्मिन् मम परमकृतज्ञतायाः चिह्नम्।"
     ],
     "da": [
-     "Konvertér PDF-filer til Word, PowerPoint og Excel.",
-     "Tilføj og redigér bogmærker (punkter i indholdsfortegnelsen).",
-     "Vælg de sprog, som OCR genkender.",
-     "Kommentarfilter: Filtrér fremhævninger og huskesedler efter type og farve.",
-     "Duplikér billeder og figurer, og angiv deres størrelse og vinkel præcist.",
-     "Se opdateringshistorikken, og søg efter en nyere version direkte i appen.",
-     "Teksterne på alle sprog er gennemgået, og fejl ved gemning og konvertering er rettet.",
-     "Den allerførste, der købte denne app, var fra Danmark. Som tegn på min dybeste taknemmelighed over for ham eller hende har jeg tilføjet dansk og dets stamfader, oldnordisk."
+     "Konvertering til Word, PowerPoint og Excel.",
+     "Tilføjelse og redigering af indholdsfortegnelsen (bogmærker).",
+     "Valg af sprog til OCR (tekstgenkendelse).",
+     "Nyt kommentarfilter.",
+     "Duplikering af billeder og figurer og præcis angivelse af størrelse og vinkel.",
+     "Opdateringshistorik og søgning efter nye versioner direkte i appen.",
+     "Gennemgåede tekster på alle sprog og rettede fejl ved gemning og konvertering.",
+     "Dansk og dets stamfader, oldnordisk – som tegn på min dybeste taknemmelighed over for den allerførste køber af denne app, som kom fra Danmark."
     ],
     "non": [
-     "ᛋᚿᚢ PDF ᛁ Word, PowerPoint ᛂᚦᛆ Excel.",
-     "ᚵᛂᚱ ᚴᛆᛔᛁᛐᚢᛚᛆᛋᚴᚱᛆ ᚮᚴ ᛒᚱᛂᛦᛐ ᚼᛂᚿᛁ.",
-     "ᚡᛂᛚ ᛐᚢᚿᚵᚢᚱ ᚦᛅᚱ ᛂᚱ OCR ᛋᚴᛆᛚ ᛚᛂᛋᛆ.",
-     "ᛘᛂᚦ ᛋᚴᛦᚱᛁᚿᚵᛆᛋᚴᛁᛚᛁᚢ ᚵᚱᛂᛁᚿ ᛚᛦᛋᛁᚿᚵᛆᚱ ᚮᚴ ᛋᛂᚦᛚᛆ ᛂᛔᛐᛁᚱ ᚴᛦᚿᛁ ᚮᚴ ᛚᛁᛐ.",
-     "ᛐᚡᛁᚠᛆᛚᛑᛆ ᛘᛦᚿᛑᛁᚱ ᚮᚴ ᛚᛁᚴᛁ, ᚮᚴ ᛋᛂᛐ ᛋᛐᛅᚱᚦ ᚦᛂᛁᚱᛆ ᚮᚴ ᚼᚮᚱᚿ ᛘᛂᚦ ᛐᚰᛚᚢᛘ.",
-     "ᛋᛂ ᛋᚰᚵᚢ ᚢᛐᚵᛆᚠᚿᛆ ᛁ ᛋᛁᛆᛚᚠᚢ ᛐᚮᛚᛁᚿᚢ, ᚮᚴ ᛚᛂᛁᛐᛆ ᚼᚡᛆᚱᛐ ᚿᛦᚱᛁ ᚢᛐᚵᛆᚠᛆ ᛋᛂ ᛐᛁᛚ.",
-     "ᚮᚱᚦ ᛐᚮᛚᛋᛁᚿᛋ ᛒᚯᛐ ᛆ ᚰᛚᚢᛘ ᛐᚢᚿᚵᚢᛘ, ᚮᚴ ᛚᛦᛐᛁ ᛁ ᚵᛂᛦᛘᛋᛚᚢ ᚮᚴ ᛋᚿᚢᚿᛁᚿᚵᛁ ᛒᚯᛐ.",
-     "ᛋᛆ ᛂᚱ ᚠᛦᚱᛋᛐᚱ ᚴᛂᛦᛔᛐᛁ ᚦᛂᛐᛆ ᛐᚮᛚ, ᚡᛆᚱ ᚮᚱ ᛑᛆᚿᛘᚰᚱᚴᚢ. ᛁ ᛁᛆᚱᛐᛂᚵᚿ ᛘᛂᛋᛐᚱᛆᚱ ᚦᛆᚴᛆᚱ ᚡᛁᚦ ᚼᛆᚿ ᛂᚦᛆ ᚼᛆᚿᛆ ᛚᛂᛐ ᛂᚴ ᛐᚮᛚᛁᛐ ᛘᛅᛚᛆ ᛆ ᛑᛆᚿᛋᚴᛆ ᛐᚢᚿᚵᚢ ᚮᚴ ᛆ ᚿᚮᚱᚯᚿᚢ, ᛂᚱ ᚼᚮᚿ ᛂᚱ ᛆᚠ ᚴᚮᛘᛁᚿ."
+     "ᛋᚿᚢᚿᛁᚿᚵ PDF ᛁ Word, PowerPoint ᚮᚴ Excel.",
+     "ᚵᛂᚱᚦ ᚴᛆᛔᛁᛐᚢᛚᛆᛋᚴᚱᛆᚱ ᚮᚴ ᛒᚱᛂᛦᛐᛁᚿᚵ ᚼᛂᚿᛆᚱ.",
+     "ᚡᛆᛚ ᛐᚢᚿᚵᚿᛆ ᚦᛂᛁᚱᛆ ᛂᚱ OCR ᛚᛂᛋ.",
+     "ᛋᛁᛆ ᛋᚴᛦᚱᛁᚿᚵᛆ ᛂᛔᛐᛁᚱ ᚴᛦᚿᛁ ᚮᚴ ᛚᛁᛐ.",
+     "ᛐᚡᛁᚠᛆᛚᛑᛆᚿ ᛘᛦᚿᛑᛆ ᚮᚴ ᛚᛁᚴᛁᛆ, ᚮᚴ ᛋᛐᚯᚱᚦ ᚦᛂᛁᚱᛆ ᚮᚴ ᚼᚮᚱᚿ ᛋᛂᛐ ᛘᛂᚦ ᛐᚰᛚᚢᛘ.",
+     "ᛋᛆᚵᛆ ᚢᛐᚵᛆᚠᚿᛆ ᚮᚴ ᛚᛂᛁᛐ ᚿᛦᚱᛆᚱ ᚢᛐᚵᛆᚠᚢ ᛁ ᛋᛁᛆᛚᚠᚢ ᛐᚮᛚᛁᚿᚢ.",
+     "ᛒᛂᛐᚱᛆ ᚮᚱᚦᛆᛚᛆᚵ ᛆ ᚰᛚᚢᛘ ᛐᚢᚿᚵᚢᛘ, ᚮᚴ ᚢᛘᛒᚯᛐᚱ ᛆ ᚵᛂᛦᛘᛋᛚᚢ ᚮᚴ ᛋᚿᚢᚿᛁᚿᚵᚢ.",
+     "ᛑᛆᚿᛋᚴᛆ ᚮᚴ ᚿᚮᚱᚯᚿᛐ ᛘᛆᛚ, ᛂᚱ ᚼᚮᚿ ᛂᚱ ᛆᚠ ᚴᚮᛘᛁᚿ, ᛐᛁᛚ ᛁᛆᚱᛐᛂᚵᚿᛆ ᛆᛐ ᛂᚴ ᚴᛆᚿ ᛘᛂᛋᛐᛆ ᚦᚰᚴ ᚦᛂᛁᛘ ᛘᛆᚿᛁ ᚮᚱ ᛑᛆᚿᛘᚰᚱᚴᚢ ᛂᚱ ᚠᛦᚱᛋᛐᚱ ᚴᛂᛦᛔᛐᛁ ᛐᚮᛚᛁᛐ."
     ]
    }
   },
@@ -376,137 +533,137 @@
    "version": "1.0.1",
    "notes": {
     "ja": [
-     "表示言語に、ドイツ語、ポルトガル語（ブラジル・ポルトガル）、ヒンディー語、ベンガル語、ウルドゥー語、ラテン語、古代ギリシア語、サンスクリットを加え、全 17 言語になりました。",
-     "OCR の高精度な言語データを、ボタンひとつでダウンロードできるようになりました。",
-     "保存した PDF のファイル サイズを小さくしました。",
-     "テキスト ボックスで、PC にインストールされているフォントを使えるようになりました。",
-     "そのほかの不具合の修正と改善。"
+     "表示言語に 8 言語を追加し、全 17 言語に対応",
+     "OCR の高精度な言語データのダウンロードに対応",
+     "保存した PDF のファイル サイズの縮小",
+     "テキスト ボックスで、PC にインストールされているフォントに対応",
+     "そのほかの不具合の修正と改善"
     ],
     "en": [
-     "New interface languages: German, Portuguese (Brazil and Portugal), Hindi, Bengali, Urdu, Latin, Ancient Greek and Sanskrit, for 17 in all.",
-     "High-accuracy OCR language data now downloads in one click.",
-     "Saved PDFs are smaller.",
-     "Text boxes can use any font installed on your PC.",
+     "Added 8 interface languages, for 17 in all.",
+     "Added support for downloading high-accuracy OCR language data.",
+     "Reduced the file size of saved PDFs.",
+     "Added support for fonts installed on your PC in text boxes.",
      "Other fixes and improvements."
     ],
     "zh_CN": [
-     "新增德语、葡萄牙语（巴西和葡萄牙）、印地语、孟加拉语、乌尔都语、拉丁语、古希腊语和梵语界面，共支持 17 种语言。",
-     "OCR 高精度语言数据现在一键即可下载。",
-     "保存的 PDF 文件更小。",
-     "文本框可以使用电脑上安装的任何字体。",
-     "其他问题修复和改进。"
+     "新增 8 种界面语言，共支持 17 种语言",
+     "支持下载高精度 OCR 语言数据",
+     "减小所保存 PDF 的文件大小",
+     "文本框支持使用电脑上安装的字体",
+     "其他问题修复和改进"
     ],
     "ko": [
-     "독일어, 포르투갈어(브라질 및 포르투갈), 힌디어, 벵골어, 우르두어, 라틴어, 고대 그리스어, 산스크리트어를 추가하여 모두 17개 언어를 지원합니다.",
-     "OCR 고정밀 언어 데이터를 버튼 하나로 다운로드할 수 있습니다.",
-     "저장한 PDF의 파일 크기가 작아졌습니다.",
-     "텍스트 상자에서 PC에 설치된 모든 글꼴을 사용할 수 있습니다.",
-     "그 밖의 문제 수정 및 개선."
+     "표시 언어 8개 추가, 모두 17개 언어 지원",
+     "OCR 고정밀 언어 데이터 다운로드 지원",
+     "저장한 PDF의 파일 크기 축소",
+     "텍스트 상자에서 PC에 설치된 글꼴 사용 지원",
+     "그 밖의 문제 수정 및 개선"
     ],
     "es": [
-     "Nuevos idiomas de la interfaz: alemán, portugués (Brasil y Portugal), hindi, bengalí, urdu, latín, griego antiguo y sánscrito; ya son 17.",
-     "Los datos de idioma de alta precisión para el OCR se descargan con un clic.",
-     "Los PDF guardados ocupan menos.",
-     "Los cuadros de texto pueden usar cualquier fuente instalada en tu PC.",
+     "Ocho idiomas de la interfaz nuevos, hasta un total de 17.",
+     "Descarga de datos de idioma de alta precisión para el OCR.",
+     "PDF guardados más ligeros.",
+     "Compatibilidad con las fuentes instaladas en el PC en los cuadros de texto.",
      "Otras correcciones y mejoras."
     ],
     "fr": [
-     "Nouvelles langues d'interface : allemand, portugais (Brésil et Portugal), hindi, bengali, ourdou, latin, grec ancien et sanskrit, soit 17 langues en tout.",
-     "Les données de langue haute précision de l'OCR se téléchargent en un clic.",
-     "Les PDF enregistrés sont plus légers.",
-     "Les zones de texte acceptent toutes les polices installées sur votre PC.",
+     "Huit nouvelles langues d'interface, soit 17 langues en tout.",
+     "Téléchargement en un clic des données de langue haute précision de l'OCR.",
+     "PDF enregistrés plus légers.",
+     "Prise en charge des polices installées sur votre PC dans les zones de texte.",
      "Autres corrections et améliorations."
     ],
     "ru": [
-     "Новые языки интерфейса: немецкий, португальский (Бразилия и Португалия), хинди, бенгальский, урду, латынь, древнегреческий и санскрит — всего 17 языков.",
-     "Высокоточные языковые данные для OCR загружаются одной кнопкой.",
-     "Сохраненные PDF стали меньше.",
-     "В текстовых полях можно использовать любые шрифты, установленные на компьютере.",
+     "Восемь новых языков интерфейса — всего 17 языков.",
+     "Скачивание высокоточных языковых данных OCR.",
+     "Уменьшение размера сохраненных PDF.",
+     "Поддержка шрифтов, установленных на компьютере, в текстовых полях.",
      "Прочие исправления и улучшения."
     ],
     "ar": [
-     "لغات واجهة جديدة: الألمانية والبرتغالية (البرازيل والبرتغال) والهندية والبنغالية والأردية واللاتينية واليونانية القديمة والسنسكريتية، ليصبح المجموع 17 لغة.",
-     "أصبح تنزيل بيانات اللغة عالية الدقة للتعرف الضوئي على الحروف بنقرة واحدة.",
-     "أصبحت ملفات PDF المحفوظة أصغر حجماً.",
-     "يمكن لمربعات النص استخدام أي خط مثبت على جهازك.",
+     "إضافة 8 لغات إلى لغات الواجهة، ليصبح المجموع 17 لغة.",
+     "دعم تنزيل بيانات اللغة عالية الدقة لـ OCR.",
+     "تقليل حجم ملفات PDF المحفوظة.",
+     "دعم الخطوط المثبتة على جهاز الكمبيوتر في مربعات النص.",
      "إصلاحات وتحسينات أخرى."
     ],
     "de": [
-     "pdfNote gibt es jetzt auf Deutsch! Neu sind außerdem Portugiesisch (Brasilien und Portugal), Hindi, Bengalisch, Urdu, Latein, Altgriechisch und Sanskrit – insgesamt 17 Sprachen.",
-     "Hochgenaue Sprachdaten für die OCR lassen sich mit einem Klick herunterladen.",
-     "Gespeicherte PDFs sind kleiner.",
-     "Textfelder können jede auf Ihrem PC installierte Schriftart verwenden.",
+     "Acht neue Oberflächensprachen, insgesamt 17.",
+     "Hochgenaue OCR-Sprachdaten zum Herunterladen.",
+     "Kleinere Dateigröße gespeicherter PDFs.",
+     "Textfelder mit allen auf Ihrem PC installierten Schriftarten.",
      "Weitere Fehlerbehebungen und Verbesserungen."
     ],
     "pt_BR": [
-     "O pdfNote agora está em português (Brasil e Portugal)! Também chegaram alemão, hindi, bengali, urdu, latim, grego antigo e sânscrito, totalizando 17 idiomas.",
-     "Os dados de idioma de alta precisão do OCR agora são baixados com um clique.",
-     "Os PDFs salvos ficaram menores.",
-     "As caixas de texto podem usar qualquer fonte instalada no seu PC.",
+     "Oito novos idiomas da interface, totalizando 17.",
+     "Download de dados de idioma de alta precisão para o OCR.",
+     "PDFs salvos menores.",
+     "Suporte às fontes instaladas no PC nas caixas de texto.",
      "Outras correções e melhorias."
     ],
     "pt_PT": [
-     "O pdfNote já está disponível em português (Portugal e Brasil)! Foram também adicionados alemão, hindi, bengali, urdu, latim, grego antigo e sânscrito, num total de 17 idiomas.",
-     "Os dados de idioma de alta precisão do OCR passam a ser transferidos com um clique.",
-     "Os PDFs guardados ficaram mais pequenos.",
-     "As caixas de texto podem utilizar qualquer tipo de letra instalado no seu PC.",
+     "Oito novos idiomas da interface, num total de 17.",
+     "Transferência de dados de idioma de alta precisão para o OCR.",
+     "PDFs guardados mais pequenos.",
+     "Suporte para os tipos de letra instalados no PC nas caixas de texto.",
      "Outras correções e melhorias."
     ],
     "hi": [
-     "pdfNote अब हिंदी में! साथ ही जर्मन, पुर्तगाली (ब्राज़ील और पुर्तगाल), बांग्ला, उर्दू, लैटिन, प्राचीन यूनानी और संस्कृत भी जोड़ी गई हैं, अब कुल 17 भाषाएँ.",
-     "OCR का उच्च सटीकता वाला भाषा डेटा अब एक क्लिक में डाउनलोड होता है.",
-     "सहेजे गए PDF अब छोटे होते हैं.",
-     "टेक्स्ट बॉक्स में आपके PC पर इंस्टॉल किया गया कोई भी फ़ॉन्ट उपयोग किया जा सकता है.",
+     "इंटरफ़ेस में 8 नई भाषाएँ, अब कुल 17 भाषाएँ.",
+     "OCR के उच्च सटीकता वाले भाषा डेटा को डाउनलोड करने का समर्थन.",
+     "सहेजे गए PDF का फ़ाइल आकार छोटा किया गया.",
+     "टेक्स्ट बॉक्स में PC पर इंस्टॉल किए गए फ़ॉन्ट का समर्थन.",
      "अन्य समस्याओं का समाधान और सुधार."
     ],
     "bn": [
-     "pdfNote এখন বাংলায়! সঙ্গে জার্মান, পর্তুগিজ (ব্রাজিল ও পর্তুগাল), হিন্দি, উর্দু, লাতিন, প্রাচীন গ্রিক ও সংস্কৃতও যোগ হয়েছে, এখন মোট 17টি ভাষা।",
-     "OCR-এর উচ্চ নির্ভুলতার ভাষার ডেটা এখন এক ক্লিকে ডাউনলোড করা যায়।",
-     "সংরক্ষিত PDF এখন আকারে ছোট।",
-     "টেক্সট বক্সে আপনার PC-তে ইনস্টল করা যেকোনো ফন্ট ব্যবহার করা যায়।",
+     "ইন্টারফেসে 8টি নতুন ভাষা, এখন মোট 17টি ভাষা।",
+     "OCR-এর উচ্চ নির্ভুলতার ভাষার ডেটা ডাউনলোডের সমর্থন।",
+     "সংরক্ষিত PDF-এর ফাইলের আকার ছোট করা হয়েছে।",
+     "টেক্সট বক্সে PC-তে ইনস্টল করা ফন্টের সমর্থন।",
      "অন্যান্য সমস্যার সমাধান ও উন্নতি।"
     ],
     "ur": [
-     "pdfNote اب اردو میں! ساتھ ہی جرمن، پرتگالی (برازیل اور پرتگال)، ہندی، بنگالی، لاطینی، قدیم یونانی اور سنسکرت بھی شامل کی گئی ہیں، اب کل 17 زبانیں۔",
-     "OCR کا اعلیٰ درستی والا زبان کا ڈیٹا اب ایک کلک میں ڈاؤن لوڈ ہوتا ہے۔",
-     "محفوظ کی گئی PDF فائلیں اب چھوٹی ہوتی ہیں۔",
-     "ٹیکسٹ باکس میں آپ کے PC پر انسٹال شدہ کوئی بھی فونٹ استعمال کیا جا سکتا ہے۔",
+     "انٹرفیس میں 8 نئی زبانوں کا اضافہ، اب کل 17 زبانیں۔",
+     "OCR کے اعلیٰ درستی والے زبان کے ڈیٹا کو ڈاؤن لوڈ کرنے کی سہولت۔",
+     "محفوظ کی گئی PDF فائلوں کے سائز میں کمی۔",
+     "ٹیکسٹ باکس میں PC پر انسٹال شدہ فونٹس کی معاونت۔",
      "دیگر خرابیوں کی درستی اور بہتریاں۔"
     ],
     "la": [
-     "Novae linguae instrumenti: Germanica, Lusitana (Brasiliae et Lusitaniae), Hindica, Bengalica, Urdu, Latina, Graeca antiqua, Sanscrita; nunc XVII in summa.",
-     "Data linguae ad OCR accurata uno ictu deponuntur.",
-     "PDF servata minora sunt.",
-     "Capsae textus omnibus litterarum formis in machina tua institutis uti possunt.",
-     "Aliae correctiones et emendationes."
+     "Additae instrumento linguae octo; iam omnino septendecim.",
+     "Addita data linguae ad OCR accuratiora, quae arcessere potes.",
+     "PDF servata minora facta.",
+     "Additae capsis textus formae litterarum in machina tua institutae.",
+     "Alia correcta et emendata."
     ],
     "grc": [
-     "Νέαι γλῶσσαι τοῦ ὀργάνου· Γερμανική, Λυσιτανική (Βραζιλίας τε καὶ Λυσιτανίας), Ἰνδική, Βεγγαλική, Οὐρδοῦ, Λατίνη, Ἀρχαία Ἑλληνική, Σανσκριτική· νῦν ἑπτακαίδεκα αἱ πᾶσαι.",
-     "Τὰ ἀκριβῆ γλωσσικὰ δεδομένα τοῦ OCR μιᾷ πληγῇ κατάγεται.",
-     "Τὰ φυλαχθέντα PDF ἐλάττω ἐστίν.",
-     "Τὰ πλαίσια τοῦ κειμένου πᾶσι τοῖς τύποις τῶν γραμμάτων τοῖς ἐν τῇ σῇ μηχανῇ χρῆσθαι δύναται.",
-     "Ἄλλαι ἐπανορθώσεις καὶ βελτιώσεις."
+     "Προσετέθησαν τῷ ὀργάνῳ ὀκτὼ γλῶτται, καὶ ἐγένοντο αἱ πᾶσαι ἑπτακαίδεκα.",
+     "Προσετέθη ἀκριβέστερα γλωττικὰ δεδομένα τοῦ OCR, ἃ ἔξεστι μεταπέμψασθαι.",
+     "Τὰ φυλαχθέντα PDF ἐλάττω ἐγένετο.",
+     "Προσετέθησαν τοῖς πλαισίοις κειμένου οἱ ἐν τῇ σῇ μηχανῇ τύποι γραμμάτων.",
+     "Καὶ ἄλλα ἐπηνωρθώθη καὶ βελτίω ἐγένετο."
     ],
     "sa": [
-     "साधनस्य नूतनाः भाषाः — जर्मन्, पोर्तुगीज् (ब्राजील्-पोर्तुगाल्), हिन्दी, बाङ्ला, उर्दू, लातिनी, प्राचीनग्रीक्, संस्कृतम् — इदानीं सप्तदश भाषाः।",
-     "OCR-अर्थं सूक्ष्मः भाषादत्तांशः एकेन स्पर्शेन अवतार्यते।",
-     "रक्षितानि PDF लघुतराणि।",
-     "पाठपेटिकाः सङ्गणके प्रतिष्ठापितान् सर्वान् अक्षराकारान् उपयोक्तुं शक्नुवन्ति।",
-     "अन्यानि संशोधनानि परिष्काराश्च।"
+     "साधनस्य अष्टौ नूतनाः भाषाः, पूर्वाभिः सह सप्तदश।",
+     "OCR-अर्थं सूक्ष्मस्य भाषादत्तांशस्य आनयनम्।",
+     "रक्षितानां PDF-सञ्चिकानां लाघवम्।",
+     "सङ्गणके प्रतिष्ठापितानाम् अक्षररूपाणां पाठपेटिकासु उपयोगः।",
+     "अन्ये दोषपरिहाराः परिष्काराः च।"
     ],
     "da": [
-     "Nye sprog i brugerfladen: tysk, portugisisk (Brasilien og Portugal), hindi, bengali, urdu, latin, oldgræsk og sanskrit – i alt 17.",
-     "OCR-sprogdata med høj nøjagtighed downloades nu med ét klik.",
-     "Gemte PDF-filer fylder mindre.",
-     "Tekstfelter kan bruge alle skrifttyper, der er installeret på din pc.",
+     "Otte nye sprog i brugerfladen, i alt 17.",
+     "Download af OCR-sprogdata med høj nøjagtighed.",
+     "Mindre filstørrelse for gemte PDF-filer.",
+     "Tekstfelter understøtter alle skrifttyper, der er installeret på din pc.",
      "Andre rettelser og forbedringer."
     ],
     "non": [
-     "ᚿᛦᛁᛆᚱ ᛐᚢᚿᚵᚢᚱ ᛐᚮᛚᛋᛁᚿᛋ: ᚦᛦᚦᚡᛂᚱᛋᚴᛆ, ᛔᚮᚱᛐᚢᚵᛆᛚᛋᚴᛆ (ᛒᚱᛆᛋᛁᛚᛁᚢ ᚮᚴ ᛔᚮᚱᛐᚢᚵᛆᛚᛋ), ᚼᛁᚿᛑᛁ, ᛒᛂᚿᚵᛆᛚᛋᚴᛆ, ᚢᚱᛑᚢ, ᛚᛆᛐᛁᚿᛆ, ᚠᚮᚱᚿᚵᚱᛁᚴᛋᚴᛆ ᚮᚴ ᛋᛆᚿᛋᚴᚱᛁᛐ; ᚿᚢ ᛋᛁᛆᚢᛐᛁᛆᚿ ᛆᛚᛋ.",
-     "ᚿᛆᚴᚡᛅᛘ ᛐᚢᚿᚵᚢᚵᚰᚵᚿ OCR ᛋᚯᚴᛁᛆᛋᚴ ᛘᛂᚦ ᛂᛁᚿᚢ ᚼᛆᚿᛑᛐᛆᚴᛁ.",
-     "ᚵᛂᛦᛘᛑ PDF ᛂᚱᚢ ᛘᛁᚿᛁ.",
-     "ᚱᛁᛐᚱᛂᛁᛐᛁᚱ ᛘᛂᚵᛆ ᚿᛦᛐᛆ ᛆᛚᛆᚱ ᛋᛐᛆᚠᛆᚵᛂᚱᚦᛁᚱ ᛂᚱ ᛋᛂᛐᛆᚱ ᛂᚱᚢ ᛁ ᚡᛂᛚ ᚦᛁᚿᛆ.",
-     "ᛆᚦᚱᛆᚱ ᛒᚯᛐᚱ."
+     "ᛆᛐᛆ ᚿᛦᛁᛆᚱ ᛐᚢᚿᚵᚢᚱ ᛐᚮᛚᛋᛁᚿᛋ, ᛋᛁᛆᚢᛐᛁᛆᚿ ᛆᛚᛋ.",
+     "ᚿᛆᚴᚡᛅᛘ ᛐᚢᚿᚵᚢᚵᚰᚵᚿ OCR, ᛂᚱ ᛋᚯᚴᛁᛆ ᛘᛆ.",
+     "ᛘᛁᚿᛁ ᚵᛂᛦᛘᛑᛆᚱ PDF-ᛋᚴᚱᛆᚱ.",
+     "ᛋᛐᛆᚠᛆᚵᛂᚱᚦᛁᚱ ᚡᛂᛚᛆᚱ ᚦᛁᚿᛆᚱ ᛁ ᚱᛁᛐᚱᛂᛁᛐᚢᛘ.",
+     "ᛆᚦᚱᛆᚱ ᚢᛘᛒᚯᛐᚱ."
     ]
    }
   },
@@ -514,16 +671,16 @@
    "version": "1.0.0",
    "notes": {
     "ja": [
-     "pdfNote の最初の版です。"
+     "pdfNote の最初の版"
     ],
     "en": [
      "The first release of pdfNote."
     ],
     "zh_CN": [
-     "pdfNote 的第一个版本。"
+     "pdfNote 的第一个版本"
     ],
     "ko": [
-     "pdfNote의 첫 번째 버전입니다."
+     "pdfNote의 첫 번째 버전"
     ],
     "es": [
      "Primera versión de pdfNote."
@@ -538,13 +695,13 @@
      "أول إصدار من pdfNote."
     ],
     "de": [
-     "Die erste Version von pdfNote."
+     "Erste Version von pdfNote."
     ],
     "pt_BR": [
-     "A primeira versão do pdfNote."
+     "Primeira versão do pdfNote."
     ],
     "pt_PT": [
-     "A primeira versão do pdfNote."
+     "Primeira versão do pdfNote."
     ],
     "hi": [
      "pdfNote का पहला संस्करण."
@@ -562,13 +719,13 @@
      "Ἡ πρώτη ἔκδοσις τοῦ pdfNote."
     ],
     "sa": [
-     "pdfNote-इत्यस्य प्रथमं संस्करणम्।"
+     "pdfNote इत्यस्य प्रथमं संस्करणम्।"
     ],
     "da": [
-     "Den første version af pdfNote."
+     "Første version af pdfNote."
     ],
     "non": [
-     "ᚠᛦᚱᛋᛐᛆ ᚢᛐᚵᛆᚠᛆ pdfNote."
+     "ᚼᛁᚿ ᚠᛦᚱᛋᛐᛆ ᚢᛐᚵᛆᚠᛆ pdfNote."
     ]
    }
   }

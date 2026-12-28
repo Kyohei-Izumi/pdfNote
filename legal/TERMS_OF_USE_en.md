@@ -1,6 +1,6 @@
 # pdfNote Terms of Use
 
-Last updated: November 10, 2026
+Last updated: December 23, 2026
 
 **PLEASE READ THESE TERMS CAREFULLY. SECTION 6 (PURCHASES ARE FINAL; REFUNDS), SECTION 13 (DISCLAIMER OF WARRANTIES) AND SECTION 14 (LIMITATION OF LIABILITY) LIMIT YOUR REMEDIES.**
 
@@ -116,9 +116,13 @@ Last updated: November 10, 2026
 
 8.5 Text recognized by OCR may contain errors. Check it against the original wherever accuracy matters.
 
-8.6 Text in text boxes is drawn with fonts installed in Windows and is embedded in the document when it is saved. The Store Edition is designed to offer only fonts whose embedding settings permit this. You are responsible for complying with the license terms of the fonts that you use.
+8.6 Text in text boxes and text rewritten with the Edit Existing Text feature is drawn with fonts installed in Windows and is embedded in the document when it is saved. The Store Edition is designed to use only fonts whose embedding settings permit this. Where the original font cannot be used, rewritten text may look different from the original. You are responsible for complying with the license terms of the fonts that you use.
 
 8.7 The Store Edition is not designed or intended for use in situations in which its failure could lead to death, personal injury or severe physical or environmental damage.
+
+8.8 You are responsible for keeping the certificates, private keys and passwords that you use for digital signatures safe. Whether a digital signature made with the Store Edition has a particular legal effect, and whether other software shows it as valid, depends on the certificate, the signature format, the other party's software and the laws that apply. The result of checking a digital signature that you received is based on the trusted lists used for the check and on the information that could be obtained.
+
+8.9 Answers in the AI chat are produced by models of OpenAI or other third parties and may contain errors or inappropriate content. Check them against the original text or other reliable sources wherever accuracy matters. It is your responsibility to decide whether to send text from documents that contain other people's personal or confidential information in the AI chat.
 
 ## 9. Privacy
 
@@ -148,11 +152,13 @@ Last updated: November 10, 2026
 
 12.2 Printing, opening links and similar operations rely on Windows, printer drivers and other applications, which are subject to their own terms. We are not responsible for them.
 
+12.3 If you use ChatGPT in the AI chat of the Store Edition, ChatGPT is a service provided by OpenAI under the terms of use between you and OpenAI, not by us. Using ChatGPT requires your own ChatGPT account, and your usage counts toward the limits of your plan. Depending on your ChatGPT plan, you may be unable to use ChatGPT in the Store Edition. We charge nothing for the use of ChatGPT. If OpenAI changes, limits or ends its service, ChatGPT may stop working in the Store Edition, and ChatGPT is not a premium feature. We are not responsible for ChatGPT.
+
 ## 13. Disclaimer of Warranties
 
 13.1 TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, THE STORE EDITION AND THE PREMIUM FEATURES ARE PROVIDED "AS IS", "WITH ALL FAULTS" AND "AS AVAILABLE", WITHOUT WARRANTY OR CONDITION OF ANY KIND, WHETHER EXPRESS, IMPLIED OR STATUTORY, INCLUDING ANY WARRANTY OR CONDITION OF MERCHANTABILITY, SATISFACTORY QUALITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY, TITLE OR NON-INFRINGEMENT.
 
-13.2 IN PARTICULAR, WE DO NOT WARRANT THAT THE STORE EDITION WILL MEET YOUR REQUIREMENTS, OPERATE WITHOUT INTERRUPTION OR ERROR, OPEN, DISPLAY, PRINT OR SAVE EVERY PDF FILE CORRECTLY, OR BE COMPATIBLE WITH ANY OTHER SOFTWARE, OR THAT REDACTION, SANITIZING OR OCR WILL PRODUCE COMPLETE OR ACCURATE RESULTS.
+13.2 IN PARTICULAR, WE DO NOT WARRANT THAT THE STORE EDITION WILL MEET YOUR REQUIREMENTS, OPERATE WITHOUT INTERRUPTION OR ERROR, OPEN, DISPLAY, PRINT OR SAVE EVERY PDF FILE CORRECTLY, OR BE COMPATIBLE WITH ANY OTHER SOFTWARE, OR THAT REDACTION, SANITIZING, OCR, REWRITING WITH THE EDIT EXISTING TEXT FEATURE, CHECKING DIGITAL SIGNATURES OR THE AI CHAT WILL PRODUCE COMPLETE OR ACCURATE RESULTS.
 
 13.3 MICROSOFT GIVES NO WARRANTY IN RESPECT OF THE STORE EDITION.
 

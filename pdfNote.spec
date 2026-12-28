@@ -3,6 +3,8 @@
 import glob
 import os
 
+from PyInstaller.utils.hooks import collect_data_files
+
 # The folder this spec file is in (PyInstaller sets SPECPATH), so the
 # published source builds from wherever it is checked out -- part of
 # letting users rebuild pdfNote against a modified Qt (LGPL-3.0 s.4(d)).
@@ -46,6 +48,13 @@ EXCLUDED_MODULES = [
     'PIL._imagingmath', 'PIL.ImageMath', 'PIL._imagingmorph', 'PIL.ImageMorph',
     'PIL._imagingtk', 'PIL.ImageTk',
     'fire', 'termcolor',
+    # Left in a development environment by the AI chat's Foundry Local
+    # (8.9-8.13), and found by code that only tries them: pyHanko's
+    # "requests" fetchers (pdfNote gives them its own stand-in for requests,
+    # see _signing_fetcher_backend), yarl (pydantic), NumPy's f2py
+    # (charset_normalizer). The exe has none of them.
+    'openai', 'foundry_local_sdk', 'onnxruntime', 'onnxruntime_genai_core',
+    'requests', 'urllib3', 'charset_normalizer', 'pydantic', 'pydantic_core',
     'PySide6.QtQml', 'PySide6.QtQuick', 'PySide6.QtOpenGL',
     'PySide6.QtPdf', 'PySide6.QtVirtualKeyboard',
 ]
@@ -96,8 +105,14 @@ a = Analysis(
     + [(f'{ROOT}/legal/{name}', 'legal') for name in LEGAL_FILES]
     # The interface languages kept one file a language (6.4); the
     # self-test fails an executable that left one out.
-    + [(path, 'i18n') for path in sorted(glob.glob(f'{ROOT}/i18n/*.json'))],
+    + [(path, 'i18n') for path in sorted(glob.glob(f'{ROOT}/i18n/*.json'))]
+    # Digital signatures (8.3): pyHanko checks the EU's list of trusted
+    # lists against the signers' certificates it carries, read from its own
+    # folder. signxml brings its XML schemas through its own hook.
+    + collect_data_files('pyhanko', includes=['**/*.pem']),
     # asn1crypto reads who signed a signed PDF (7.9); imported where used.
+    # pyHanko and the rest of the signing (8.3) are imported where used too,
+    # and found there.
     hiddenimports=STORE_MODULES + ['asn1crypto', 'asn1crypto.cms'],
     hookspath=[],
     hooksconfig={},
@@ -135,3 +150,34 @@ exe = EXE(
     version=f'{ROOT}/version_info.txt',
     icon=[f'{ROOT}/pdfNote.ico'],
 )
+
+# The stack of every thread that has no size of its own (8.51), the window's
+# among them: 64 MB in place of the 2 MB in the header of PyInstaller's
+# bootloader, which has no setting for it. MuPDF and Qt call themselves for
+# every level of what they go through, and at the end of the stack Windows
+# ends pdfNote without a word. What is known to go deep has a larger stack of
+# its own (with_deep_stack in app.py, docs/DEEP_DOCUMENTS.md); this is the net
+# under the rest. Only reserved: memory is used as far as a stack grows.
+STACK_RESERVE = 64 * 1024 * 1024
+
+
+def reserve_stack(path, size):
+    """Write SizeOfStackReserve into the header of a 64-bit Windows program."""
+    with open(path, 'r+b') as program:
+        program.seek(0x3C)
+        # After "PE\0\0" and the file header's 20 bytes.
+        optional = int.from_bytes(program.read(4), 'little') + 24
+        program.seek(optional)
+        if program.read(2) != b'\x0b\x02':
+            raise SystemExit(f'{path} is not a 64-bit Windows program')
+        program.seek(optional + 72)
+        program.write(size.to_bytes(8, 'little'))
+
+
+if os.name == 'nt':
+    from PyInstaller.utils.win32 import winutils
+
+    # Tried again, as PyInstaller does with its own changes to the header: a
+    # virus scan can hold the file just written.
+    exe._retry_operation(reserve_stack, exe.name, STACK_RESERVE)
+    exe._retry_operation(winutils.update_exe_pe_checksum, exe.name)
